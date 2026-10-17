@@ -1,0 +1,99 @@
+{
+ "per_condition": [
+  {
+   "condition": "design-deepseek-off-symbolic",
+   "calls": 720,
+   "truncation": 0.004166666666666667,
+   "parse_failure": 0.04027777777777778,
+   "spent_usd": 0.09644995249999999
+  },
+  {
+   "condition": "design-deepseek-on-symbolic",
+   "calls": 720,
+   "truncation": 0.02638888888888889,
+   "parse_failure": 0.030555555555555555,
+   "spent_usd": 2.575465261524001
+  },
+  {
+   "condition": "design-deepseek-on-symbolic-draw1",
+   "calls": 720,
+   "truncation": 0.013888888888888888,
+   "parse_failure": 0.016666666666666666,
+   "spent_usd": 3.1677936688000017
+  },
+  {
+   "condition": "design-gemma-on-symbolic",
+   "calls": 720,
+   "truncation": 0.03888888888888889,
+   "parse_failure": 0.07222222222222222,
+   "spent_usd": 2.2974633020000006
+  },
+  {
+   "condition": "design-qwen-on-symbolic",
+   "calls": 720,
+   "truncation": 0.17777777777777778,
+   "parse_failure": 0.2652777777777778,
+   "spent_usd": 2.284273970000002
+  }
+ ],
+ "measured_tokens_per_call": {
+  "design-deepseek-off": 84.77715877437326,
+  "design-deepseek-on": 7082.601540616247,
+  "design-gemma-on": 11623.573611111111,
+  "design-qwen-on": 16412.969283276452
+ },
+ "flags": [
+  "D3: design-qwen-on-symbolic truncates 18% of replies (limit 5%): raise the cap"
+ ],
+ "estimate": {
+  "D1": {
+   "cost_usd": 11.705337034469155,
+   "worst_usd": 25.277576722285716
+  },
+  "D2": {
+   "cost_usd": 18.542948313545075,
+   "worst_usd": 53.92283084228571
+  },
+  "D3": {
+   "cost_usd": 0.06163671458177477,
+   "worst_usd": 0.5123656594285714
+  },
+  "D4": {
+   "cost_usd": 3.507925266151261,
+   "worst_usd": 11.839405659428571
+  },
+  "E1": {
+   "cost_usd": 2.513254386983941,
+   "worst_usd": 6.559967718036572
+  },
+  "E2": {
+   "cost_usd": 1.032935058985414,
+   "worst_usd": 1.1741095645714288
+  },
+  "E3": {
+   "cost_usd": 10.092038687306363,
+   "worst_usd": 11.422785641142859
+  },
+  "E4": {
+   "cost_usd": 0.1394180153784268,
+   "worst_usd": 0.23281237028571428
+  }
+ },
+ "estimate_usd": 47.59549347740141,
+ "estimate_worst_usd": 110.94185417746515,
+ "ceiling_usd": 95.19098695480282,
+ "assumptions": {
+  "chars_per_token": 3.5,
+  "oracle_reply_tokens": 108.71960317460318,
+  "agent_reply_tokens": 150,
+  "reasoning_tokens": 3000,
+  "design_reasoning_tokens": 7000,
+  "best_assumed": "qwen",
+  "measured": {
+   "design-deepseek-off": 84.77715877437326,
+   "design-deepseek-on": 7082.601540616247,
+   "design-gemma-on": 11623.573611111111,
+   "design-qwen-on": 16412.969283276452
+  }
+ }
+}

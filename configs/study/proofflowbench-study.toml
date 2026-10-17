@@ -1,0 +1,242 @@
+# The ProofFlowBench LLM study on the release (run 16-17 October 2026).
+#
+# Offline dry run (sends nothing, writes counts and a cost estimate per block):
+#     .venv/bin/python experiments/run_study.py dry-run
+# A paid part needs an OpenRouter key and a cap:
+#     .venv/bin/python experiments/run_study.py go --part pilot --budget 3
+#
+# Design and execution are separate studies. A planner's design is graded
+# symbolically against the target (levels, planners and presentations) and is
+# not executed, except in the check E4. Teams are executed on the certified
+# structure and on fixed perturbations of it, each with a symbolic ground truth
+# Each block varies one dimension; every other stays at [defaults]. A
+# condition shared by two blocks runs once.
+
+[defaults]
+planner = "deepseek"
+executor = "deepseek"
+presentation = "symbolic"
+graph = "certified"            # E* in the acyclic row, the turns of X* in the cyclic row
+design_reasoning = "on"        # the strong planners may not turn reasoning off
+execution_reasoning = "off"
+
+[units]
+full = 120                     # per dataset: every record
+small = 24                     # expensive planners and the best planner in D2: the first 24 of the same order
+salt = "proofflowbench-eval"
+
+# -- design (planners graded against the target) -----------------------------
+
+[blocks.D1]                    # information levels and planners
+kind = "design"
+planners = ["deepseek", "qwen", "gemma"]
+# Nemotron (free) was taken out on 16 October: its free endpoint answered no call
+# within 5-15 minutes (HTTP 504 in the probe), which would stall the part.
+# Set aside on 16 October (cost, and reasoning that cannot be turned off), kept in
+# [[models]] for later: "deepseek-pro", "gemini-flash", "qwen-max", "gemini-argon".
+
+[blocks.D2]                    # presentation; symbolic is shared with D1
+kind = "design"
+planners = ["deepseek", "best"]
+presentations = ["abstract", "symbolic", "discursive", "narrative", "shuffled"]
+best_units = "small"
+
+[blocks.D3]                    # reasoning, on the default planner only
+kind = "design"
+reasoning = ["off"]
+
+[blocks.D4]                    # a second sample of the default point
+kind = "design"
+draws = [1]
+
+# -- execution (teams on the certified graph and its perturbations) ---------
+
+[blocks.E1]                    # what each kind of structural error does
+kind = "execution"
+graphs = ["certified", "cut1", "cut2", "reverse", "spurious", "description", "full", "single",
+          "drop-send", "drop-turn", "swap", "revisit", "one-pass", "certified-rounds"]
+# certified-rounds (added 16 October): the certified channels under the rounds protocol,
+# after the cyclic description graphs (which run under rounds) succeeded far more often
+# than the one-pass certified plan; it separates turns from channels.
+
+[blocks.E2]                    # what the agents read, on the certified graph
+kind = "execution"
+presentations = ["abstract", "discursive"]
+
+[blocks.E3]                    # execution reasoning, on the certified graph
+kind = "execution"
+reasoning = ["on"]
+
+[blocks.E5]                    # other executors (added 16 October, after review): is distribution hard for them too?
+kind = "execution"
+executors = ["qwen", "gemma"]
+graphs = ["certified", "single"]
+
+# Causal tests of why teams fail (added 16 October, after the failure analysis of the
+# replayed traces): the certified plan, with one change to what the agents are told.
+# facts: each agent's certified transmissions ("Plan: send F to B"); needs: the kinds of
+# facts each colleague's rules use; chain: an instruction to apply its rules to a fixed
+# point within the turn. The plan and its ground truth are the certified ones.
+[blocks.E6]
+kind = "execution"
+graphs = ["certified+facts", "certified+needs", "certified+chain", "certified+facts+chain"]
+
+[blocks.E9]                    # control for E6's facts plan: same format and length, facts nobody needs (added after review)
+kind = "execution"
+graphs = ["certified+decoy"]
+
+[blocks.E7]                    # the facts plan with the other executors
+kind = "execution"
+executors = ["qwen", "gemma"]
+graphs = ["certified+facts"]
+
+[blocks.E8]                    # the facts plan with reasoning on (first run on 24 units per dataset, then all)
+kind = "execution"
+reasoning = ["on"]
+graphs = ["certified+facts"]
+
+[blocks.E4]                    # do real designs behave as their perturbation class predicts?
+kind = "check"
+planners = ["deepseek", "best"]
+units = 12                     # per dataset, the first of each planner's units
+
+[execution]
+held_out_cases = 2             # family records: the first two test cases of the 60/20/20 split
+rounds_on = ["acyclic-family"] # the rounds graphs (full, single) run on acyclic-family only
+
+[generation]
+temperature = 1.0
+seed = 0
+# Reply caps, reasoning included when on. The pilot of 16 October found low-effort
+# reasoning running to 1.6k-13.6k tokens per design call, so 3,000 truncated most
+# replies; the design cap with reasoning is 24,000.
+max_tokens = { off = 1000, on = 24000 }        # design calls
+agent_max_tokens = { off = 1000, on = 8000 }   # agent calls
+effort = "low"                           # reasoning effort when on
+ignore_providers = ["AtlasCloud"]
+# Providers avoided by routing only (not part of a request's identity, so cached calls
+# still replay). GMICloud reasons although reasoning is disabled (16 October: 56 agent
+# calls, reasoning to the cap, empty replies); such replies are rejected by the cache
+# and re-sent (proofflow.study.run.invalid_reply).
+avoid_providers = ["GMICloud"]
+base_url = "https://openrouter.ai/api/v1"
+
+# Assumptions of the dry-run estimate, replaced by the pilot's measurements.
+[estimate]
+agent_reply_tokens = 150
+reasoning_tokens = 3000          # per agent call with reasoning on
+design_reasoning_tokens = 7000   # per design call with reasoning on (pilot of 16 October: 1.6k-13.6k)
+best_assumed = "qwen"            # D2 and E4 priced with the costliest planner of D1 until D1 names the best
+
+# Prices in $ per million tokens (input, output) and the dated snapshot each
+# identifier resolves to, read from OpenRouter's public model list on 16 October 2026
+# (experiments/run_study.py models); all accept the reasoning parameter.
+# Tier: cheap and free models run units.full, expensive ones units.small. A
+# ``free_id`` is the model's free endpoint, tried first (same snapshot, checked);
+# the paid ``id`` serves once the free endpoint refuses, for the rest of a condition.
+[[models]]
+label = "deepseek"
+id = "deepseek/deepseek-v4.1-flash"
+canonical = "deepseek/deepseek-v4.1-flash-20260910"
+prices = [0.036, 0.684]
+tier = "cheap"
+
+[[models]]
+label = "qwen"
+id = "qwen/qwen3.8-flash"
+canonical = "qwen/qwen3.8-flash-20260826"
+prices = [0.15, 0.47]
+tier = "cheap"
+
+[[models]]
+label = "gemma"
+id = "google/gemma-4-26b-a4b-it"
+free_id = "google/gemma-4-26b-a4b-it:free"
+canonical = "google/gemma-4-26b-a4b-it-20260403"
+prices = [0.09, 0.30]
+tier = "cheap"
+
+[[models]]
+label = "nemotron"               # free only: a planner in D1 at no cost (added 16 October)
+id = "nvidia/nemotron-3-ultra-550b-a55b:free"
+canonical = "nvidia/nemotron-3-ultra-550b-a55b-20260604"
+prices = [0.0, 0.0]
+tier = "free"
+
+[[models]]
+label = "deepseek-pro"
+id = "deepseek/deepseek-v4-pro-0813"
+canonical = "deepseek/deepseek-v4-pro-20260813"
+prices = [0.66, 1.98]
+tier = "expensive"
+
+[[models]]
+label = "gemini-flash"
+id = "google/gemini-3.8-flash"
+canonical = "google/gemini-3.8-flash-20260902"
+prices = [0.825, 4.125]
+tier = "expensive"
+
+[[models]]
+label = "qwen-max"
+id = "qwen/qwen3.8-max-0902"
+canonical = "qwen/qwen3.8-max-20260902"
+prices = [2.0, 6.0]
+tier = "expensive"
+
+[[models]]
+label = "gemini-argon"
+id = "google/gemini-4-argon"
+canonical = "google/gemini-4-argon-20261013"
+prices = [2.0, 10.0]
+tier = "expensive"
+
+# A part's report flags any condition whose replies hit the cap more often than this.
+[checks]
+max_truncation = 0.05
+# The ceiling proposed after the pilot is this multiple of the re-computed estimate.
+ceiling_factor = 2.0
+
+# Parts of a paid run; each needs its own approval and cap. A part runs the
+# conditions of its blocks not already saved in its output folder.
+[parts.pilot]
+description = "two units per dataset of every block except D2's best planner: measures reply lengths and prices"
+blocks = ["D1", "D2", "D3", "D4", "E1", "E2", "E3", "E4"]
+units = 2
+budget_usd = 6.0
+out = "study-pilot-2026-10-16b"   # the first pilot (3,000-token cap) is kept in study-pilot-2026-10-16
+
+# The study, in parts, each in its own folder so that parts run in parallel without
+# sharing a cache file. Caps (16 October): about twice the dry-run estimate with the
+# measured reasoning lengths (design 11, presentation 16, execution 14), within the
+# account balance; the second pilot was stopped in favour of the main run.
+[parts.design]
+description = "D1 (names the best planner), D3, D4"
+blocks = ["D1", "D3", "D4"]
+budget_usd = 22.0
+out = "study-2026-10"
+
+[parts.presentation]
+description = "D2 (its best planner is read from the design part's best.json)"
+blocks = ["D2"]
+budget_usd = 28.0
+out = "study-2026-10-presentation"
+best_from = "study-2026-10"
+
+[parts.execution]
+description = "E1-E5 (E4 reads the designs of the design part)"
+blocks = ["E1", "E2", "E3", "E4", "E5"]
+budget_usd = 18.0
+out = "study-2026-10-execution"
+best_from = "study-2026-10"
+designs_from = "study-2026-10"
+
+# The outcome-only learners (offline, CPU only) keep their own subset.
+[reinforce]
+per_dataset = 12
+
+[parts.interventions]
+description = "E6-E8: the causal tests of why teams fail"
+blocks = ["E6", "E7", "E8", "E9"]
+budget_usd = 6.0
+out = "study-2026-10-interventions"

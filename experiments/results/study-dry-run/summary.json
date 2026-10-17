@@ -1,0 +1,964 @@
+{
+ "checks": {
+  "oracle_designs_not_correct": 0,
+  "solver_disagrees_with_ground_truth": 0,
+  "certified_runs_unsolved": 0,
+  "check_runs_unsolved": 0,
+  "unreadable_prompt_lines": 0
+ },
+ "estimate": {
+  "blocks": {
+   "D1": {
+    "conditions": [
+     {
+      "condition": "design-deepseek-on-symbolic",
+      "units": 120,
+      "calls": 720,
+      "paid_calls": 720,
+      "input_tokens_per_call": 767.1936507936507,
+      "output_tokens_per_call": 7108.719603174603,
+      "cost_usd": 3.5207878896,
+      "worst_usd": 11.839405659428571
+     },
+     {
+      "condition": "design-qwen-on-symbolic",
+      "units": 120,
+      "calls": 720,
+      "paid_calls": 720,
+      "input_tokens_per_call": 767.1936507936507,
+      "output_tokens_per_call": 7108.719603174603,
+      "cost_usd": 2.488447628,
+      "worst_usd": 8.204456914285714
+     },
+     {
+      "condition": "design-gemma-on-symbolic",
+      "units": 120,
+      "calls": 720,
+      "paid_calls": 720,
+      "input_tokens_per_call": 767.1936507936507,
+      "output_tokens_per_call": 7108.719603174603,
+      "cost_usd": 1.5851975828571427,
+      "worst_usd": 5.233714148571428
+     },
+     {
+      "condition": "design-nemotron-on-symbolic",
+      "units": 120,
+      "calls": 720,
+      "paid_calls": 720,
+      "input_tokens_per_call": 767.1936507936507,
+      "output_tokens_per_call": 7108.719603174603,
+      "cost_usd": 0.0,
+      "worst_usd": 0.0
+     }
+    ],
+    "cost_usd": 7.594433100457143,
+    "worst_usd": 25.277576722285716,
+    "calls": 2880,
+    "paid_calls": 2880
+   },
+   "D2": {
+    "conditions": [
+     {
+      "condition": "design-deepseek-on-abstract",
+      "units": 120,
+      "calls": 720,
+      "paid_calls": 720,
+      "input_tokens_per_call": 592.8698412698413,
+      "output_tokens_per_call": 7108.719603174603,
+      "cost_usd": 3.5162694164571433,
+      "worst_usd": 11.834887186285714
+     },
+     {
+      "condition": "design-deepseek-on-discursive",
+      "units": 120,
+      "calls": 720,
+      "paid_calls": 720,
+      "input_tokens_per_call": 823.9884920634921,
+      "output_tokens_per_call": 7108.719603174603,
+      "cost_usd": 3.522260011885715,
+      "worst_usd": 11.840877781714287
+     },
+     {
+      "condition": "design-deepseek-on-narrative",
+      "units": 120,
+      "calls": 720,
+      "paid_calls": 720,
+      "input_tokens_per_call": 839.6468253968254,
+      "output_tokens_per_call": 7108.719603174603,
+      "cost_usd": 3.5226658758857146,
+      "worst_usd": 11.841283645714284
+     },
+     {
+      "condition": "design-deepseek-on-shuffled",
+      "units": 120,
+      "calls": 720,
+      "paid_calls": 720,
+      "input_tokens_per_call": 765.218253968254,
+      "output_tokens_per_call": 7108.719603174603,
+      "cost_usd": 3.5207366873142862,
+      "worst_usd": 11.839354457142857
+     },
+     {
+      "condition": "design-qwen-on-abstract",
+      "units": 24,
+      "calls": 144,
+      "paid_calls": 144,
+      "input_tokens_per_call": 617.7857142857142,
+      "output_tokens_per_call": 7108.719603174603,
+      "cost_usd": 0.4944623141714285,
+      "worst_usd": 1.6376641714285713
+     },
+     {
+      "condition": "design-qwen-on-discursive",
+      "units": 24,
+      "calls": 144,
+      "paid_calls": 144,
+      "input_tokens_per_call": 876.9265873015872,
+      "output_tokens_per_call": 7108.719603174603,
+      "cost_usd": 0.5000597570285714,
+      "worst_usd": 1.6432616142857144
+     },
+     {
+      "condition": "design-qwen-on-narrative",
+      "units": 24,
+      "calls": 144,
+      "paid_calls": 144,
+      "input_tokens_per_call": 895.938492063492,
+      "output_tokens_per_call": 7108.719603174603,
+      "cost_usd": 0.5004704141714286,
+      "worst_usd": 1.6436722714285716
+     },
+     {
+      "condition": "design-qwen-on-shuffled",
+      "units": 24,
+      "calls": 144,
+      "paid_calls": 144,
+      "input_tokens_per_call": 810.6349206349206,
+      "output_tokens_per_call": 7108.719603174603,
+      "cost_usd": 0.4986278570285714,
+      "worst_usd": 1.6418297142857143
+     }
+    ],
+    "cost_usd": 16.07555233394286,
+    "worst_usd": 53.92283084228571,
+    "calls": 3456,
+    "paid_calls": 3456
+   },
+   "D3": {
+    "conditions": [
+     {
+      "condition": "design-deepseek-off-symbolic",
+      "units": 120,
+      "calls": 720,
+      "paid_calls": 720,
+      "input_tokens_per_call": 767.1936507936507,
+      "output_tokens_per_call": 108.71960317460318,
+      "cost_usd": 0.0734278896,
+      "worst_usd": 0.5123656594285714
+     }
+    ],
+    "cost_usd": 0.0734278896,
+    "worst_usd": 0.5123656594285714,
+    "calls": 720,
+    "paid_calls": 720
+   },
+   "D4": {
+    "conditions": [
+     {
+      "condition": "design-deepseek-on-symbolic-draw1",
+      "units": 120,
+      "calls": 720,
+      "paid_calls": 720,
+      "input_tokens_per_call": 767.1936507936507,
+      "output_tokens_per_call": 7108.719603174603,
+      "cost_usd": 3.5207878896,
+      "worst_usd": 11.839405659428571
+     }
+    ],
+    "cost_usd": 3.5207878896,
+    "worst_usd": 11.839405659428571,
+    "calls": 720,
+    "paid_calls": 720
+   },
+   "E1": {
+    "conditions": [
+     {
+      "condition": "exec-deepseek-off-symbolic-certified",
+      "units": 120,
+      "calls": 5279,
+      "paid_calls": 4664,
+      "input_tokens_per_call": 256.00514166644115,
+      "output_tokens_per_call": 150,
+      "cost_usd": 0.5215106873063622,
+      "worst_usd": 0.5902776411428572
+     },
+     {
+      "condition": "exec-deepseek-off-symbolic-cut1",
+      "units": 120,
+      "calls": 2539,
+      "paid_calls": 973,
+      "input_tokens_per_call": 208.00641422382265,
+      "output_tokens_per_call": 150,
+      "cost_usd": 0.10711584867743207,
+      "worst_usd": 0.2795140182857143
+     },
+     {
+      "condition": "exec-deepseek-off-symbolic-cut2",
+      "units": 120,
+      "calls": 2505,
+      "paid_calls": 991,
+      "input_tokens_per_call": 196.4264613629883,
+      "output_tokens_per_call": 150,
+      "cost_usd": 0.10868431043558596,
+      "worst_usd": 0.2747267382857143
+     },
+     {
+      "condition": "exec-deepseek-off-symbolic-reverse",
+      "units": 120,
+      "calls": 2539,
+      "paid_calls": 681,
+      "input_tokens_per_call": 210.98655263602095,
+      "output_tokens_per_call": 150,
+      "cost_usd": 0.0750431463244247,
+      "worst_usd": 0.2797864148571429
+     },
+     {
+      "condition": "exec-deepseek-off-symbolic-spurious",
+      "units": 120,
+      "calls": 5073,
+      "paid_calls": 1159,
+      "input_tokens_per_call": 260.7907408971868,
+      "output_tokens_per_call": 150,
+      "cost_usd": 0.12979463287319423,
+      "worst_usd": 0.5681174914285714
+     },
+     {
+      "condition": "exec-deepseek-off-symbolic-description",
+      "units": 120,
+      "calls": 1921,
+      "paid_calls": 1779,
+      "input_tokens_per_call": 204.66780694578716,
+      "output_tokens_per_call": 150,
+      "cost_usd": 0.195633145028036,
+      "worst_usd": 0.4914471754526661
+     },
+     {
+      "condition": "exec-deepseek-off-symbolic-full",
+      "units": 120,
+      "calls": 9068,
+      "paid_calls": 8448,
+      "input_tokens_per_call": 323.3094082802949,
+      "output_tokens_per_call": 150,
+      "cost_usd": 0.9650922437214696,
+      "worst_usd": 2.3304784294410488
+     },
+     {
+      "condition": "exec-deepseek-off-symbolic-single",
+      "units": 120,
+      "calls": 240,
+      "paid_calls": 240,
+      "input_tokens_per_call": 422.53095238095233,
+      "output_tokens_per_call": 150,
+      "cost_usd": 0.02827466742857143,
+      "worst_usd": 0.3392960091428572
+     },
+     {
+      "condition": "exec-deepseek-off-symbolic-drop-send",
+      "units": 120,
+      "calls": 2740,
+      "paid_calls": 1367,
+      "input_tokens_per_call": 269.38008342022937,
+      "output_tokens_per_call": 150,
+      "cost_usd": 0.15351093266527635,
+      "worst_usd": 0.3076956514285714
+     },
+     {
+      "condition": "exec-deepseek-off-symbolic-drop-turn",
+      "units": 120,
+      "calls": 2380,
+      "paid_calls": 692,
+      "input_tokens_per_call": 265.01992797118845,
+      "output_tokens_per_call": 150,
+      "cost_usd": 0.07760137644561825,
+      "worst_usd": 0.2668949074285714
+     },
+     {
+      "condition": "exec-deepseek-off-symbolic-swap",
+      "units": 120,
+      "calls": 2740,
+      "paid_calls": 541,
+      "input_tokens_per_call": 274.1824817518248,
+      "output_tokens_per_call": 150,
+      "cost_usd": 0.06084657801459855,
+      "worst_usd": 0.30816936000000006
+     },
+     {
+      "condition": "exec-deepseek-off-symbolic-revisit",
+      "units": 120,
+      "calls": 3033,
+      "paid_calls": 392,
+      "input_tokens_per_call": 282.884932410155,
+      "output_tokens_per_call": 150,
+      "cost_usd": 0.04421127216617211,
+      "worst_usd": 0.34207344000000006
+     },
+     {
+      "condition": "exec-deepseek-off-symbolic-one-pass",
+      "units": 120,
+      "calls": 1612,
+      "paid_calls": 408,
+      "input_tokens_per_call": 277.42006380716055,
+      "output_tokens_per_call": 150,
+      "cost_usd": 0.04593554589719957,
+      "worst_usd": 0.18149044114285717
+     }
+    ],
+    "cost_usd": 2.513254386983941,
+    "worst_usd": 6.559967718036572,
+    "calls": 41669,
+    "paid_calls": 22335
+   },
+   "E2": {
+    "conditions": [
+     {
+      "condition": "exec-deepseek-off-abstract-certified",
+      "units": 120,
+      "calls": 5279,
+      "paid_calls": 4624,
+      "input_tokens_per_call": 199.66649527778532,
+      "output_tokens_per_call": 150,
+      "cost_usd": 0.5076596834699213,
+      "worst_usd": 0.5795708194285715
+     },
+     {
+      "condition": "exec-deepseek-off-discursive-certified",
+      "units": 120,
+      "calls": 5279,
+      "paid_calls": 4664,
+      "input_tokens_per_call": 278.42681243742055,
+      "output_tokens_per_call": 150,
+      "cost_usd": 0.5252753755154926,
+      "worst_usd": 0.5945387451428572
+     }
+    ],
+    "cost_usd": 1.032935058985414,
+    "worst_usd": 1.1741095645714288,
+    "calls": 10558,
+    "paid_calls": 9288
+   },
+   "E3": {
+    "conditions": [
+     {
+      "condition": "exec-deepseek-on-symbolic-certified",
+      "units": 120,
+      "calls": 5279,
+      "paid_calls": 4664,
+      "input_tokens_per_call": 256.00514166644115,
+      "output_tokens_per_call": 3150,
+      "cost_usd": 10.092038687306363,
+      "worst_usd": 11.422785641142859
+     }
+    ],
+    "cost_usd": 10.092038687306363,
+    "worst_usd": 11.422785641142859,
+    "calls": 5279,
+    "paid_calls": 4664
+   },
+   "E4": {
+    "conditions": [
+     {
+      "condition": "check-deepseek-on-symbolic-by-deepseek-off",
+      "units": 12,
+      "calls": 1037,
+      "paid_calls": 621,
+      "input_tokens_per_call": 268.1341782614685,
+      "output_tokens_per_call": 150,
+      "cost_usd": 0.0697090076892134,
+      "worst_usd": 0.11640618514285714
+     },
+     {
+      "condition": "check-qwen-on-symbolic-by-deepseek-off",
+      "units": 12,
+      "calls": 1037,
+      "paid_calls": 621,
+      "input_tokens_per_call": 268.1341782614685,
+      "output_tokens_per_call": 150,
+      "cost_usd": 0.0697090076892134,
+      "worst_usd": 0.11640618514285714
+     }
+    ],
+    "cost_usd": 0.1394180153784268,
+    "worst_usd": 0.23281237028571428,
+    "calls": 2074,
+    "paid_calls": 1242
+   }
+  },
+  "cost_usd": 41.041847362254146,
+  "worst_usd": 110.94185417746515,
+  "assumptions": {
+   "chars_per_token": 3.5,
+   "oracle_reply_tokens": 108.71960317460318,
+   "agent_reply_tokens": 150,
+   "reasoning_tokens": 3000,
+   "design_reasoning_tokens": 7000,
+   "best_assumed": "qwen",
+   "measured": {}
+  }
+ },
+ "pilot_estimate": {
+  "blocks": {
+   "D1": {
+    "conditions": [
+     {
+      "condition": "design-deepseek-on-symbolic",
+      "units": 2,
+      "calls": 12,
+      "paid_calls": 12,
+      "input_tokens_per_call": 707.0952380952381,
+      "output_tokens_per_call": 7108.719603174603,
+      "cost_usd": 0.058653835645714296,
+      "worst_usd": 0.19729746514285718
+     },
+     {
+      "condition": "design-qwen-on-symbolic",
+      "units": 2,
+      "calls": 12,
+      "paid_calls": 12,
+      "input_tokens_per_call": 707.0952380952381,
+      "output_tokens_per_call": 7108.719603174603,
+      "cost_usd": 0.04136594999047619,
+      "worst_usd": 0.13663277142857144
+     },
+     {
+      "condition": "design-gemma-on-symbolic",
+      "units": 2,
+      "calls": 12,
+      "paid_calls": 12,
+      "input_tokens_per_call": 707.0952380952381,
+      "output_tokens_per_call": 7108.719603174603,
+      "cost_usd": 0.02635505342857143,
+      "worst_usd": 0.08716366285714286
+     },
+     {
+      "condition": "design-nemotron-on-symbolic",
+      "units": 2,
+      "calls": 12,
+      "paid_calls": 12,
+      "input_tokens_per_call": 707.0952380952381,
+      "output_tokens_per_call": 7108.719603174603,
+      "cost_usd": 0.0,
+      "worst_usd": 0.0
+     }
+    ],
+    "cost_usd": 0.12637483906476193,
+    "worst_usd": 0.42109389942857145,
+    "calls": 48,
+    "paid_calls": 48
+   },
+   "D2": {
+    "conditions": [
+     {
+      "condition": "design-deepseek-on-abstract",
+      "units": 2,
+      "calls": 12,
+      "paid_calls": 12,
+      "input_tokens_per_call": 548.8809523809524,
+      "output_tokens_per_call": 7108.719603174603,
+      "cost_usd": 0.058585487074285715,
+      "worst_usd": 0.1972291165714286
+     },
+     {
+      "condition": "design-deepseek-on-discursive",
+      "units": 2,
+      "calls": 12,
+      "paid_calls": 12,
+      "input_tokens_per_call": 753.8095238095239,
+      "output_tokens_per_call": 7108.719603174603,
+      "cost_usd": 0.05867401621714287,
+      "worst_usd": 0.19731764571428573
+     },
+     {
+      "condition": "design-deepseek-on-narrative",
+      "units": 2,
+      "calls": 12,
+      "paid_calls": 12,
+      "input_tokens_per_call": 763.7142857142858,
+      "output_tokens_per_call": 7108.719603174603,
+      "cost_usd": 0.05867829507428572,
+      "worst_usd": 0.19732192457142855
+     },
+     {
+      "condition": "design-deepseek-on-shuffled",
+      "units": 2,
+      "calls": 12,
+      "paid_calls": 12,
+      "input_tokens_per_call": 707.0476190476192,
+      "output_tokens_per_call": 7108.719603174603,
+      "cost_usd": 0.05865381507428573,
+      "worst_usd": 0.1972974445714286
+     },
+     {
+      "condition": "design-qwen-on-abstract",
+      "units": 2,
+      "calls": 12,
+      "paid_calls": 12,
+      "input_tokens_per_call": 548.8809523809524,
+      "output_tokens_per_call": 7108.719603174603,
+      "cost_usd": 0.04108116427619048,
+      "worst_usd": 0.13634798571428572
+     },
+     {
+      "condition": "design-qwen-on-discursive",
+      "units": 2,
+      "calls": 12,
+      "paid_calls": 12,
+      "input_tokens_per_call": 753.8095238095239,
+      "output_tokens_per_call": 7108.719603174603,
+      "cost_usd": 0.041450035704761905,
+      "worst_usd": 0.13671685714285717
+     },
+     {
+      "condition": "design-qwen-on-narrative",
+      "units": 2,
+      "calls": 12,
+      "paid_calls": 12,
+      "input_tokens_per_call": 763.7142857142858,
+      "output_tokens_per_call": 7108.719603174603,
+      "cost_usd": 0.04146786427619048,
+      "worst_usd": 0.1367346857142857
+     },
+     {
+      "condition": "design-qwen-on-shuffled",
+      "units": 2,
+      "calls": 12,
+      "paid_calls": 12,
+      "input_tokens_per_call": 707.0476190476192,
+      "output_tokens_per_call": 7108.719603174603,
+      "cost_usd": 0.041365864276190475,
+      "worst_usd": 0.13663268571428572
+     }
+    ],
+    "cost_usd": 0.39995654197333336,
+    "worst_usd": 1.3355983457142857,
+    "calls": 96,
+    "paid_calls": 96
+   },
+   "D3": {
+    "conditions": [
+     {
+      "condition": "design-deepseek-off-symbolic",
+      "units": 2,
+      "calls": 12,
+      "paid_calls": 12,
+      "input_tokens_per_call": 707.0952380952381,
+      "output_tokens_per_call": 108.71960317460318,
+      "cost_usd": 0.0011978356457142858,
+      "worst_usd": 0.008513465142857144
+     }
+    ],
+    "cost_usd": 0.0011978356457142858,
+    "worst_usd": 0.008513465142857144,
+    "calls": 12,
+    "paid_calls": 12
+   },
+   "D4": {
+    "conditions": [
+     {
+      "condition": "design-deepseek-on-symbolic-draw1",
+      "units": 2,
+      "calls": 12,
+      "paid_calls": 12,
+      "input_tokens_per_call": 707.0952380952381,
+      "output_tokens_per_call": 7108.719603174603,
+      "cost_usd": 0.058653835645714296,
+      "worst_usd": 0.19729746514285718
+     }
+    ],
+    "cost_usd": 0.058653835645714296,
+    "worst_usd": 0.19729746514285718,
+    "calls": 12,
+    "paid_calls": 12
+   },
+   "E1": {
+    "conditions": [
+     {
+      "condition": "exec-deepseek-off-symbolic-certified",
+      "units": 2,
+      "calls": 62,
+      "paid_calls": 58,
+      "input_tokens_per_call": 305.31336405529953,
+      "output_tokens_per_call": 150,
+      "cost_usd": 0.006588294304147466,
+      "worst_usd": 0.007042659428571429
+     },
+     {
+      "condition": "exec-deepseek-off-symbolic-cut1",
+      "units": 2,
+      "calls": 27,
+      "paid_calls": 16,
+      "input_tokens_per_call": 250.05291005291005,
+      "output_tokens_per_call": 150,
+      "cost_usd": 0.0017856304761904762,
+      "worst_usd": 0.0030132514285714286
+     },
+     {
+      "condition": "exec-deepseek-off-symbolic-cut2",
+      "units": 2,
+      "calls": 25,
+      "paid_calls": 11,
+      "input_tokens_per_call": 239.6914285714286,
+      "output_tokens_per_call": 150,
+      "cost_usd": 0.001223517805714286,
+      "worst_usd": 0.0027807222857142862
+     },
+     {
+      "condition": "exec-deepseek-off-symbolic-reverse",
+      "units": 2,
+      "calls": 27,
+      "paid_calls": 13,
+      "input_tokens_per_call": 279.9470899470899,
+      "output_tokens_per_call": 150,
+      "cost_usd": 0.0014648152380952381,
+      "worst_usd": 0.0030423085714285716
+     },
+     {
+      "condition": "exec-deepseek-off-symbolic-spurious",
+      "units": 2,
+      "calls": 60,
+      "paid_calls": 16,
+      "input_tokens_per_call": 314.5,
+      "output_tokens_per_call": 150,
+      "cost_usd": 0.0018227520000000002,
+      "worst_usd": 0.006835320000000001
+     },
+     {
+      "condition": "exec-deepseek-off-symbolic-description",
+      "units": 2,
+      "calls": 4,
+      "paid_calls": 3,
+      "input_tokens_per_call": 257.7857142857143,
+      "output_tokens_per_call": 150,
+      "cost_usd": 0.0003356408571428572,
+      "worst_usd": 0.0026851268571428575
+     },
+     {
+      "condition": "exec-deepseek-off-symbolic-full",
+      "units": 2,
+      "calls": 88,
+      "paid_calls": 82,
+      "input_tokens_per_call": 333.20454545454544,
+      "output_tokens_per_call": 150,
+      "cost_usd": 0.009396819818181818,
+      "worst_usd": 0.030253176000000003
+     },
+     {
+      "condition": "exec-deepseek-off-symbolic-single",
+      "units": 2,
+      "calls": 4,
+      "paid_calls": 4,
+      "input_tokens_per_call": 421.42857142857144,
+      "output_tokens_per_call": 150,
+      "cost_usd": 0.0004710857142857143,
+      "worst_usd": 0.005653028571428571
+     },
+     {
+      "condition": "exec-deepseek-off-symbolic-drop-send",
+      "units": 2,
+      "calls": 35,
+      "paid_calls": 16,
+      "input_tokens_per_call": 301.9836734693877,
+      "output_tokens_per_call": 150,
+      "cost_usd": 0.0018155425959183675,
+      "worst_usd": 0.003971499428571429
+     },
+     {
+      "condition": "exec-deepseek-off-symbolic-drop-turn",
+      "units": 2,
+      "calls": 29,
+      "paid_calls": 13,
+      "input_tokens_per_call": 285.27093596059115,
+      "output_tokens_per_call": 150,
+      "cost_usd": 0.0014673067980295568,
+      "worst_usd": 0.0032732228571428572
+     },
+     {
+      "condition": "exec-deepseek-off-symbolic-swap",
+      "units": 2,
+      "calls": 35,
+      "paid_calls": 4,
+      "input_tokens_per_call": 295.9591836734694,
+      "output_tokens_per_call": 150,
+      "cost_usd": 0.00045301812244897963,
+      "worst_usd": 0.0039639085714285715
+     },
+     {
+      "condition": "exec-deepseek-off-symbolic-revisit",
+      "units": 2,
+      "calls": 41,
+      "paid_calls": 7,
+      "input_tokens_per_call": 307.57491289198606,
+      "output_tokens_per_call": 150,
+      "cost_usd": 0.0007957088780487805,
+      "worst_usd": 0.004660580571428571
+     },
+     {
+      "condition": "exec-deepseek-off-symbolic-one-pass",
+      "units": 2,
+      "calls": 24,
+      "paid_calls": 3,
+      "input_tokens_per_call": 294.6666666666667,
+      "output_tokens_per_call": 150,
+      "cost_usd": 0.000339624,
+      "worst_usd": 0.002716992
+     }
+    ],
+    "cost_usd": 0.02795975660820354,
+    "worst_usd": 0.07989179657142857,
+    "calls": 461,
+    "paid_calls": 246
+   },
+   "E2": {
+    "conditions": [
+     {
+      "condition": "exec-deepseek-off-abstract-certified",
+      "units": 2,
+      "calls": 62,
+      "paid_calls": 58,
+      "input_tokens_per_call": 226.56682027649768,
+      "output_tokens_per_call": 150,
+      "cost_usd": 0.006423871520737328,
+      "worst_usd": 0.006866897142857143
+     },
+     {
+      "condition": "exec-deepseek-off-discursive-certified",
+      "units": 2,
+      "calls": 62,
+      "paid_calls": 58,
+      "input_tokens_per_call": 333.97235023041475,
+      "output_tokens_per_call": 150,
+      "cost_usd": 0.006648134267281106,
+      "worst_usd": 0.007106626285714286
+     }
+    ],
+    "cost_usd": 0.013072005788018433,
+    "worst_usd": 0.01397352342857143,
+    "calls": 124,
+    "paid_calls": 116
+   },
+   "E3": {
+    "conditions": [
+     {
+      "condition": "exec-deepseek-on-symbolic-certified",
+      "units": 2,
+      "calls": 62,
+      "paid_calls": 58,
+      "input_tokens_per_call": 305.31336405529953,
+      "output_tokens_per_call": 3150,
+      "cost_usd": 0.1256042943041475,
+      "worst_usd": 0.13426665942857144
+     }
+    ],
+    "cost_usd": 0.1256042943041475,
+    "worst_usd": 0.13426665942857144,
+    "calls": 62,
+    "paid_calls": 58
+   },
+   "E4": {
+    "conditions": [
+     {
+      "condition": "check-deepseek-on-symbolic-by-deepseek-off",
+      "units": 2,
+      "calls": 106,
+      "paid_calls": 62,
+      "input_tokens_per_call": 304.78167115902966,
+      "output_tokens_per_call": 150,
+      "cost_usd": 0.007041472690026954,
+      "worst_usd": 0.012038646857142858
+     },
+     {
+      "condition": "check-qwen-on-symbolic-by-deepseek-off",
+      "units": 2,
+      "calls": 106,
+      "paid_calls": 62,
+      "input_tokens_per_call": 304.78167115902966,
+      "output_tokens_per_call": 150,
+      "cost_usd": 0.007041472690026954,
+      "worst_usd": 0.012038646857142858
+     }
+    ],
+    "cost_usd": 0.014082945380053908,
+    "worst_usd": 0.024077293714285717,
+    "calls": 212,
+    "paid_calls": 124
+   }
+  },
+  "cost_usd": 0.7669020544099473,
+  "worst_usd": 2.2147124485714285,
+  "assumptions": {
+   "chars_per_token": 3.5,
+   "oracle_reply_tokens": 108.71960317460318,
+   "agent_reply_tokens": 150,
+   "reasoning_tokens": 3000,
+   "design_reasoning_tokens": 7000,
+   "best_assumed": "qwen",
+   "measured": {}
+  }
+ },
+ "design_prompt_chars": {
+  "abstract": 2075.0444444444443,
+  "discursive": 2883.9597222222224,
+  "narrative": 2938.7638888888887,
+  "shuffled": 2678.2638888888887,
+  "symbolic": 2685.177777777778
+ },
+ "agent_prompt_chars": {
+  "abstract": 698.8327334722485,
+  "discursive": 974.4938435309717,
+  "symbolic": 930.8323453886583
+ },
+ "graphs": {
+  "acyclic-instance": {
+   "certified": {
+    "records": 120,
+    "runs": 120,
+    "solvable": 120
+   },
+   "cut1": {
+    "records": 120,
+    "runs": 120,
+    "solvable": 0
+   },
+   "cut2": {
+    "records": 115,
+    "runs": 115,
+    "solvable": 0
+   },
+   "description": {
+    "records": 57,
+    "runs": 57,
+    "solvable": 57
+   },
+   "reverse": {
+    "records": 120,
+    "runs": 120,
+    "solvable": 0
+   },
+   "spurious": {
+    "records": 112,
+    "runs": 112,
+    "solvable": 112
+   }
+  },
+  "acyclic-family": {
+   "certified": {
+    "records": 120,
+    "runs": 240,
+    "solvable": 240
+   },
+   "cut1": {
+    "records": 120,
+    "runs": 240,
+    "solvable": 0
+   },
+   "cut2": {
+    "records": 114,
+    "runs": 228,
+    "solvable": 0
+   },
+   "full": {
+    "records": 120,
+    "runs": 240,
+    "solvable": 240
+   },
+   "reverse": {
+    "records": 120,
+    "runs": 240,
+    "solvable": 0
+   },
+   "single": {
+    "records": 120,
+    "runs": 240,
+    "solvable": 240
+   },
+   "spurious": {
+    "records": 111,
+    "runs": 222,
+    "solvable": 222
+   }
+  },
+  "cyclic-instance": {
+   "certified": {
+    "records": 120,
+    "runs": 120,
+    "solvable": 120
+   },
+   "drop-send": {
+    "records": 120,
+    "runs": 120,
+    "solvable": 1
+   },
+   "drop-turn": {
+    "records": 120,
+    "runs": 120,
+    "solvable": 0
+   },
+   "one-pass": {
+    "records": 120,
+    "runs": 120,
+    "solvable": 0
+   },
+   "revisit": {
+    "records": 120,
+    "runs": 120,
+    "solvable": 120
+   },
+   "spurious": {
+    "records": 99,
+    "runs": 99,
+    "solvable": 99
+   },
+   "swap": {
+    "records": 120,
+    "runs": 120,
+    "solvable": 17
+   }
+  },
+  "cyclic-family": {
+   "certified": {
+    "records": 120,
+    "runs": 240,
+    "solvable": 240
+   },
+   "drop-send": {
+    "records": 120,
+    "runs": 240,
+    "solvable": 0
+   },
+   "drop-turn": {
+    "records": 120,
+    "runs": 240,
+    "solvable": 0
+   },
+   "one-pass": {
+    "records": 120,
+    "runs": 240,
+    "solvable": 0
+   },
+   "revisit": {
+    "records": 120,
+    "runs": 240,
+    "solvable": 240
+   },
+   "spurious": {
+    "records": 111,
+    "runs": 222,
+    "solvable": 222
+   },
+   "swap": {
+    "records": 120,
+    "runs": 240,
+    "solvable": 42
+   }
+  }
+ }
+}

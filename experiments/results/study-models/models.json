@@ -1,0 +1,137 @@
+{
+ "read_at": "2026-10-16T12:47:48.311880+00:00",
+ "source": "https://openrouter.ai/api/v1/models",
+ "check": {
+  "deepseek": {
+   "id": "deepseek/deepseek-v4.1-flash",
+   "listed": true,
+   "canonical": "deepseek/deepseek-v4.1-flash-20260910",
+   "canonical_pinned": "deepseek/deepseek-v4.1-flash-20260910",
+   "reasoning_parameter": true,
+   "prices_listed": [
+    0.036,
+    0.684
+   ],
+   "prices_configured": [
+    0.036,
+    0.684
+   ],
+   "ok": true
+  },
+  "qwen": {
+   "id": "qwen/qwen3.8-flash",
+   "listed": true,
+   "canonical": "qwen/qwen3.8-flash-20260826",
+   "canonical_pinned": "qwen/qwen3.8-flash-20260826",
+   "reasoning_parameter": true,
+   "prices_listed": [
+    0.15,
+    0.47
+   ],
+   "prices_configured": [
+    0.15,
+    0.47
+   ],
+   "ok": true
+  },
+  "gemma": {
+   "id": "google/gemma-4-26b-a4b-it",
+   "listed": true,
+   "canonical": "google/gemma-4-26b-a4b-it-20260403",
+   "canonical_pinned": "google/gemma-4-26b-a4b-it-20260403",
+   "reasoning_parameter": true,
+   "prices_listed": [
+    0.09,
+    0.3
+   ],
+   "prices_configured": [
+    0.09,
+    0.3
+   ],
+   "ok": true,
+   "free_id": "google/gemma-4-26b-a4b-it:free",
+   "free_canonical": "google/gemma-4-26b-a4b-it-20260403",
+   "free_ok": true
+  },
+  "nemotron": {
+   "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "listed": true,
+   "canonical": "nvidia/nemotron-3-ultra-550b-a55b-20260604",
+   "canonical_pinned": "nvidia/nemotron-3-ultra-550b-a55b-20260604",
+   "reasoning_parameter": true,
+   "prices_listed": [
+    0.0,
+    0.0
+   ],
+   "prices_configured": [
+    0.0,
+    0.0
+   ],
+   "ok": true
+  },
+  "deepseek-pro": {
+   "id": "deepseek/deepseek-v4-pro-0813",
+   "listed": true,
+   "canonical": "deepseek/deepseek-v4-pro-20260813",
+   "canonical_pinned": "deepseek/deepseek-v4-pro-20260813",
+   "reasoning_parameter": true,
+   "prices_listed": [
+    0.66,
+    1.98
+   ],
+   "prices_configured": [
+    0.66,
+    1.98
+   ],
+   "ok": true
+  },
+  "gemini-flash": {
+   "id": "google/gemini-3.8-flash",
+   "listed": true,
+   "canonical": "google/gemini-3.8-flash-20260902",
+   "canonical_pinned": "google/gemini-3.8-flash-20260902",
+   "reasoning_parameter": true,
+   "prices_listed": [
+    0.825,
+    4.125
+   ],
+   "prices_configured": [
+    0.825,
+    4.125
+   ],
+   "ok": true
+  },
+  "qwen-max": {
+   "id": "qwen/qwen3.8-max-0902",
+   "listed": true,
+   "canonical": "qwen/qwen3.8-max-20260902",
+   "canonical_pinned": "qwen/qwen3.8-max-20260902",
+   "reasoning_parameter": true,
+   "prices_listed": [
+    2.0,
+    6.0
+   ],
+   "prices_configured": [
+    2.0,
+    6.0
+   ],
+   "ok": true
+  },
+  "gemini-argon": {
+   "id": "google/gemini-4-argon",
+   "listed": true,
+   "canonical": "google/gemini-4-argon-20261013",
+   "canonical_pinned": "google/gemini-4-argon-20261013",
+   "reasoning_parameter": true,
+   "prices_listed": [
+    2.0,
+    10.0
+   ],
+   "prices_configured": [
+    2.0,
+    10.0
+   ],
+   "ok": true
+  }
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "dataset": "acyclic-instance",
+ "task": {
+  "row": "acyclic",
+  "kind": "instance"
+ },
+ "records": 120,
+ "file": "records.jsonl.gz",
+ "sha256": "7ceb34e80a873f2b8db83cc413df983ed353adb990d4e5efe96249eb6b5557ea",
+ "structure_keys": 120,
+ "by_motif": {
+  "chain": 26,
+  "conjunction": 17,
+  "fork": 21,
+  "random": 21,
+  "relational": 16,
+  "shared": 19
+ },
+ "by_track": {
+  "choice": 58,
+  "noise": 62
+ },
+ "by_size_bin": {
+  "2-4": 35,
+  "5-8": 49,
+  "9+": 36
+ },
+ "by_domain": {
+  "air-traffic-control": 10,
+  "auction-house": 10,
+  "emergency-department": 10,
+  "film-production": 10,
+  "fisheries-inspection": 10,
+  "food-safety": 10,
+  "grid-operations": 10,
+  "insurance-claims": 10,
+  "patent-office": 10,
+  "rail-infrastructure": 10,
+  "software-release": 10,
+  "volcano-observatory": 10
+ },
+ "strata": {
+  "chain/choice/2-4": 5,
+  "chain/choice/5-8": 5,
+  "chain/choice/9+": 1,
+  "chain/noise/2-4": 5,
+  "chain/noise/5-8": 5,
+  "chain/noise/9+": 5,
+  "conjunction/choice/2-4": 5,
+  "conjunction/choice/5-8": 4,
+  "conjunction/noise/2-4": 4,
+  "conjunction/noise/5-8": 4,
+  "fork/choice/2-4": 4,
+  "fork/choice/5-8": 4,
+  "fork/choice/9+": 4,
+  "fork/noise/2-4": 1,
+  "fork/noise/5-8": 4,
+  "fork/noise/9+": 4,
+  "random/choice/2-4": 4,
+  "random/choice/5-8": 3,
+  "random/choice/9+": 2,
+  "random/noise/2-4": 4,
+  "random/noise/5-8": 4,
+  "random/noise/9+": 4,
+  "relational/choice/5-8": 4,
+  "relational/choice/9+": 4,
+  "relational/noise/5-8": 4,
+  "relational/noise/9+": 4,
+  "shared/choice/2-4": 1,
+  "shared/choice/5-8": 4,
+  "shared/choice/9+": 4,
+  "shared/noise/2-4": 2,
+  "shared/noise/5-8": 4,
+  "shared/noise/9+": 4
+ },
+ "size": {
+  "agents": {
+   "min": 2,
+   "median": 7,
+   "max": 17
+  },
+  "skills": {
+   "min": 6,
+   "median": 14,
+   "max": 27
+  },
+  "predicates": {
+   "min": 11,
+   "median": 21,
+   "max": 38
+  },
+  "channels": {
+   "min": 1,
+   "median": 7,
+   "max": 22
+  },
+  "messages": {
+   "min": 1,
+   "median": 7,
+   "max": 23
+  },
+  "visits": {
+   "min": 2,
+   "median": 7,
+   "max": 17
+  },
+  "admissible_cases": {
+   "min": 16,
+   "median": 16,
+   "max": 128
+  }
+ },
+ "presentations": {
+  "named": 120
+ },
+ "narratives": {
+  "written": 120,
+  "rounds": {
+   "1": 120
+  }
+ },
+ "case_dependent": 58,
+ "admission": {
+  "candidates": 480,
+  "certified": 371,
+  "rejected": {
+   "no admissible case (wrong row)": 103,
+   "no admissible case (empty channel graph)": 6
+  },
+  "duplicate_structures": 32,
+  "distinct_admissible": 339,
+  "selected": 120
+ }
+}

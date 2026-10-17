@@ -1,0 +1,10 @@
+*.egg-info/
+*.pyc
+.DS_Store
+.cache/
+.pytest_cache/
+.venv/
+__pycache__/
+runs/
+.env
+generated/

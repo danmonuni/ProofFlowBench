@@ -1,0 +1,549 @@
+{
+ "exec-deepseek-off-symbolic-certified": {
+  "replayed": 720,
+  "not_replayable": 0,
+  "failed": 590,
+  "relay_attempts_per_run": 3.0597222222222222,
+  "omission": {
+   "own": 0.026841804683038265,
+   "chained": 0.24216524216524216,
+   "received": 0.12743823146944083
+  },
+  "omission_n": {
+   "own": 1751,
+   "chained": 351,
+   "received": 1538
+  },
+  "sent_share": {
+   "derived": 0.7455386649041639,
+   "raw": 0.1249085142717736
+  },
+  "required_delivered": {
+   "derived": 0.4117743522466382,
+   "raw": 0.2229299363057325
+  },
+  "required_status": {
+   "derived:delivered": 0.4117743522466382,
+   "derived:held_not_sent": 0.04968842243358478,
+   "derived:never_held": 0.4501475893735651,
+   "derived:sent_elsewhere": 0.07067891111839948,
+   "raw:held_not_sent": 0.6369426751592356,
+   "derived:blocked": 0.0177107248278124,
+   "raw:delivered": 0.2229299363057325,
+   "raw:sent_elsewhere": 0.14012738853503184
+  },
+  "root_causes": {
+   "conclusion not forwarded": 0.39661016949152544,
+   "inference omitted (existential)": 0.02711864406779661,
+   "sent to another agent": 0.376271186440678,
+   "raw fact not forwarded": 0.18305084745762712,
+   "inference omitted": 0.39661016949152544,
+   "inference omitted (conjunction)": 0.05423728813559322,
+   "blocked": 0.15932203389830507
+  }
+ },
+ "exec-deepseek-on-symbolic-certified": {
+  "replayed": 720,
+  "not_replayable": 0,
+  "failed": 220,
+  "relay_attempts_per_run": 6.558333333333334,
+  "omission": {
+   "own": 0.0005711022272986865,
+   "chained": 0.0,
+   "received": 0.0021492170709241634
+  },
+  "omission_n": {
+   "own": 1751,
+   "chained": 400,
+   "received": 3257
+  },
+  "sent_share": {
+   "derived": 0.8285965426311164,
+   "raw": 0.21663820444010734
+  },
+  "required_delivered": {
+   "derived": 0.8068219088225648,
+   "raw": 0.3885350318471338
+  },
+  "required_status": {
+   "derived:delivered": 0.8068219088225648,
+   "derived:never_held": 0.16152836995736308,
+   "raw:held_not_sent": 0.5382165605095541,
+   "raw:delivered": 0.3885350318471338,
+   "derived:held_not_sent": 0.010167267956707117,
+   "derived:sent_elsewhere": 0.021482453263365037,
+   "raw:sent_elsewhere": 0.0732484076433121
+  },
+  "root_causes": {
+   "raw fact not forwarded": 0.4090909090909091,
+   "conclusion not forwarded": 0.24545454545454545,
+   "sent to another agent": 0.41363636363636364,
+   "inference omitted (conjunction)": 0.004545454545454545,
+   "inference omitted": 0.031818181818181815
+  }
+ },
+ "exec-deepseek-off-symbolic-certified-rounds": {
+  "replayed": 691,
+  "not_replayable": 29,
+  "failed": 282,
+  "relay_attempts_per_run": 28.86396526772793,
+  "omission": {
+   "own": 0.0,
+   "chained": 0.02077922077922078,
+   "received": 0.041584158415841586
+  },
+  "omission_n": {
+   "own": 1683,
+   "chained": 385,
+   "received": 3030
+  },
+  "sent_share": {
+   "derived": 0.9003631770093162,
+   "raw": 0.35012787723785166
+  },
+  "required_delivered": {
+   "derived": 0.8072522443231825,
+   "raw": 0.5515873015873016
+  },
+  "required_status": {
+   "derived:delivered": 0.8072522443231825,
+   "derived:never_held": 0.1151205773631403,
+   "derived:blocked": 0.045238514346065836,
+   "raw:held_not_sent": 0.32142857142857145,
+   "raw:delivered": 0.5515873015873016,
+   "derived:sent_elsewhere": 0.027283928885759548,
+   "raw:sent_elsewhere": 0.12698412698412698,
+   "derived:held_not_sent": 0.005104735081851787
+  },
+  "root_causes": {
+   "raw fact not forwarded": 0.1773049645390071,
+   "blocked": 0.5141843971631206,
+   "inference omitted": 0.36524822695035464,
+   "sent to another agent": 0.3829787234042553,
+   "inference omitted (conjunction)": 0.08865248226950355,
+   "conclusion not forwarded": 0.09574468085106383
+  }
+ },
+ "exec-qwen-off-symbolic-certified": {
+  "replayed": 720,
+  "not_replayable": 0,
+  "failed": 680,
+  "relay_attempts_per_run": 1.3263888888888888,
+  "omission": {
+   "own": 0.026270702455739578,
+   "chained": 0.40540540540540543,
+   "received": 0.12206572769953052
+  },
+  "omission_n": {
+   "own": 1751,
+   "chained": 333,
+   "received": 852
+  },
+  "sent_share": {
+   "derived": 0.5315315315315315,
+   "raw": 0.08050744083922907
+  },
+  "required_delivered": {
+   "derived": 0.23761889143981632,
+   "raw": 0.17197452229299362
+  },
+  "required_status": {
+   "derived:never_held": 0.5531321744834372,
+   "derived:delivered": 0.23761889143981632,
+   "derived:held_not_sent": 0.13611020006559527,
+   "derived:blocked": 0.013447031813709412,
+   "raw:held_not_sent": 0.7547770700636943,
+   "raw:delivered": 0.17197452229299362,
+   "derived:sent_elsewhere": 0.059691702197441784,
+   "raw:sent_elsewhere": 0.0732484076433121
+  },
+  "root_causes": {
+   "inference omitted": 0.32941176470588235,
+   "conclusion not forwarded": 0.6985294117647058,
+   "raw fact not forwarded": 0.18970588235294117,
+   "blocked": 0.09411764705882353,
+   "inference omitted (existential)": 0.025,
+   "sent to another agent": 0.27794117647058825,
+   "inference omitted (conjunction)": 0.03235294117647059
+  }
+ },
+ "exec-gemma-off-symbolic-certified": {
+  "replayed": 720,
+  "not_replayable": 0,
+  "failed": 637,
+  "relay_attempts_per_run": 1.5444444444444445,
+  "omission": {
+   "own": 0.09366076527698458,
+   "chained": 0.3374233128834356,
+   "received": 0.11563636363636363
+  },
+  "omission_n": {
+   "own": 1751,
+   "chained": 326,
+   "received": 1375
+  },
+  "sent_share": {
+   "derived": 0.7819433817903596,
+   "raw": 0.04269333983898512
+  },
+  "required_delivered": {
+   "derived": 0.3794686782551656,
+   "raw": 0.054140127388535034
+  },
+  "required_status": {
+   "derived:never_held": 0.45178747130206626,
+   "derived:delivered": 0.3794686782551656,
+   "derived:held_not_sent": 0.05641193834043949,
+   "derived:blocked": 0.05346015086913742,
+   "raw:held_not_sent": 0.9171974522292994,
+   "derived:sent_elsewhere": 0.05887176123319121,
+   "raw:delivered": 0.054140127388535034,
+   "raw:sent_elsewhere": 0.028662420382165606
+  },
+  "root_causes": {
+   "inference omitted": 0.45054945054945056,
+   "inference omitted (existential)": 0.08791208791208792,
+   "conclusion not forwarded": 0.4207221350078493,
+   "blocked": 0.37362637362637363,
+   "raw fact not forwarded": 0.23076923076923078,
+   "sent to another agent": 0.27629513343799056,
+   "inference omitted (conjunction)": 0.0423861852433281
+  }
+ },
+ "exec-deepseek-off-symbolic-certified+facts": {
+  "replayed": 720,
+  "not_replayable": 0,
+  "failed": 239,
+  "relay_attempts_per_run": 0.058333333333333334,
+  "omission": {
+   "own": 0.009137635636778984,
+   "chained": 0.0535279805352798,
+   "received": 0.043905099536405784
+  },
+  "omission_n": {
+   "own": 1751,
+   "chained": 411,
+   "received": 3667
+  },
+  "sent_share": {
+   "derived": 0.7251506024096386,
+   "raw": 0.060014637716516224
+  },
+  "required_delivered": {
+   "derived": 0.8796326664480157,
+   "raw": 0.9968152866242038
+  },
+  "required_status": {
+   "derived:delivered": 0.8796326664480157,
+   "derived:blocked": 0.04886848146933421,
+   "derived:never_held": 0.06789111183994752,
+   "raw:delivered": 0.9968152866242038,
+   "derived:held_not_sent": 0.0029517874713020664,
+   "derived:sent_elsewhere": 0.0006559527714004591,
+   "raw:blocked": 0.0031847133757961785
+  },
+  "root_causes": {
+   "inference omitted": 0.5271966527196653,
+   "blocked": 0.5941422594142259,
+   "inference omitted (conjunction)": 0.25523012552301255,
+   "inference omitted (existential)": 0.02092050209205021,
+   "conclusion not forwarded": 0.05439330543933055,
+   "sent to another agent": 0.016736401673640166
+  }
+ },
+ "exec-deepseek-off-symbolic-certified+needs": {
+  "replayed": 720,
+  "not_replayable": 0,
+  "failed": 441,
+  "relay_attempts_per_run": 1.6472222222222221,
+  "omission": {
+   "own": 0.014848657909765849,
+   "chained": 0.13636363636363635,
+   "received": 0.08616283315078496
+  },
+  "omission_n": {
+   "own": 1751,
+   "chained": 374,
+   "received": 2739
+  },
+  "sent_share": {
+   "derived": 0.7006613296206057,
+   "raw": 0.06660161014881678
+  },
+  "required_delivered": {
+   "derived": 0.6938340439488356,
+   "raw": 0.5828025477707006
+  },
+  "required_status": {
+   "derived:delivered": 0.6938340439488356,
+   "derived:blocked": 0.031649721220072154,
+   "raw:delivered": 0.5828025477707006,
+   "derived:never_held": 0.23811085601836668,
+   "raw:held_not_sent": 0.35987261146496813,
+   "derived:held_not_sent": 0.01721876024926205,
+   "derived:sent_elsewhere": 0.01918661856346343,
+   "raw:sent_elsewhere": 0.05732484076433121
+  },
+  "root_causes": {
+   "inference omitted": 0.5102040816326531,
+   "raw fact not forwarded": 0.1655328798185941,
+   "blocked": 0.2811791383219955,
+   "inference omitted (conjunction)": 0.11337868480725624,
+   "inference omitted (existential)": 0.02040816326530612,
+   "conclusion not forwarded": 0.21315192743764172,
+   "sent to another agent": 0.2108843537414966
+  }
+ },
+ "exec-deepseek-off-symbolic-certified+chain": {
+  "replayed": 720,
+  "not_replayable": 0,
+  "failed": 494,
+  "relay_attempts_per_run": 2.0388888888888888,
+  "omission": {
+   "own": 0.0074243289548829245,
+   "chained": 0.03943661971830986,
+   "received": 0.04865616311399444
+  },
+  "omission_n": {
+   "own": 1751,
+   "chained": 355,
+   "received": 2158
+  },
+  "sent_share": {
+   "derived": 0.7686338206099982,
+   "raw": 0.11636984630397658
+  },
+  "required_delivered": {
+   "derived": 0.5546080682190883,
+   "raw": 0.2898089171974522
+  },
+  "required_status": {
+   "derived:delivered": 0.5546080682190883,
+   "derived:held_not_sent": 0.03870121351262709,
+   "derived:never_held": 0.31994096425057394,
+   "raw:held_not_sent": 0.6305732484076433,
+   "raw:delivered": 0.2898089171974522,
+   "derived:blocked": 0.01984257133486389,
+   "derived:sent_elsewhere": 0.06690718268284683,
+   "raw:sent_elsewhere": 0.07961783439490445
+  },
+  "root_causes": {
+   "conclusion not forwarded": 0.4048582995951417,
+   "raw fact not forwarded": 0.2145748987854251,
+   "inference omitted": 0.19838056680161945,
+   "blocked": 0.19433198380566802,
+   "sent to another agent": 0.4311740890688259,
+   "inference omitted (conjunction)": 0.044534412955465584,
+   "inference omitted (existential)": 0.012145748987854251
+  }
+ },
+ "exec-deepseek-off-symbolic-certified+facts+chain": {
+  "replayed": 720,
+  "not_replayable": 0,
+  "failed": 127,
+  "relay_attempts_per_run": 0.011111111111111112,
+  "omission": {
+   "own": 0.003997715591090805,
+   "chained": 0.014150943396226415,
+   "received": 0.019327309236947792
+  },
+  "omission_n": {
+   "own": 1751,
+   "chained": 424,
+   "received": 3984
+  },
+  "sent_share": {
+   "derived": 0.6846122940940137,
+   "raw": 0.058550866064893875
+  },
+  "required_delivered": {
+   "derived": 0.94293210888816,
+   "raw": 0.9872611464968153
+  },
+  "required_status": {
+   "derived:delivered": 0.94293210888816,
+   "derived:never_held": 0.025090193506067563,
+   "derived:blocked": 0.027877992784519516,
+   "raw:delivered": 0.9872611464968153,
+   "derived:held_not_sent": 0.003115775664152181,
+   "raw:held_not_sent": 0.006369426751592357,
+   "derived:sent_elsewhere": 0.0009839291571006887,
+   "raw:sent_elsewhere": 0.0031847133757961785,
+   "raw:blocked": 0.0031847133757961785
+  },
+  "root_causes": {
+   "inference omitted": 0.3858267716535433,
+   "blocked": 0.6614173228346457,
+   "inference omitted (conjunction)": 0.28346456692913385,
+   "inference omitted (existential)": 0.015748031496062992,
+   "conclusion not forwarded": 0.14173228346456693,
+   "raw fact not forwarded": 0.015748031496062992,
+   "sent to another agent": 0.023622047244094488
+  }
+ },
+ "exec-deepseek-off-symbolic-certified+decoy": {
+  "replayed": 720,
+  "not_replayable": 0,
+  "failed": 717,
+  "relay_attempts_per_run": 0.3541666666666667,
+  "omission": {
+   "own": 0.07766990291262135,
+   "chained": 0.33223684210526316,
+   "received": 0.21052631578947367
+  },
+  "omission_n": {
+   "own": 1751,
+   "chained": 304,
+   "received": 247
+  },
+  "sent_share": {
+   "derived": 0.4774859287054409,
+   "raw": 0.2747011466211271
+  },
+  "required_delivered": {
+   "derived": 0.08937356510331255,
+   "raw": 0.03821656050955414
+  },
+  "required_status": {
+   "derived:held_not_sent": 0.16038045260741227,
+   "derived:never_held": 0.6246310265660873,
+   "derived:delivered": 0.08937356510331255,
+   "raw:sent_elsewhere": 0.39171974522292996,
+   "derived:sent_elsewhere": 0.11003607740242703,
+   "raw:delivered": 0.03821656050955414,
+   "raw:held_not_sent": 0.5700636942675159,
+   "derived:blocked": 0.015578878320760905
+  },
+  "root_causes": {
+   "conclusion not forwarded": 0.7210599721059973,
+   "sent to another agent": 0.46722454672245467,
+   "inference omitted": 0.2789400278940028,
+   "inference omitted (existential)": 0.0502092050209205,
+   "raw fact not forwarded": 0.14644351464435146,
+   "blocked": 0.11576011157601115,
+   "inference omitted (conjunction)": 0.026499302649930265
+  }
+ },
+ "exec-qwen-off-symbolic-certified+facts": {
+  "replayed": 720,
+  "not_replayable": 0,
+  "failed": 292,
+  "relay_attempts_per_run": 0.029166666666666667,
+  "omission": {
+   "own": 0.01656196459166191,
+   "chained": 0.11224489795918367,
+   "received": 0.055176336746302616
+  },
+  "omission_n": {
+   "own": 1751,
+   "chained": 392,
+   "received": 3516
+  },
+  "sent_share": {
+   "derived": 0.7620557316869682,
+   "raw": 0.05806294218101976
+  },
+  "required_delivered": {
+   "derived": 0.8443752049852411,
+   "raw": 0.9777070063694268
+  },
+  "required_status": {
+   "derived:delivered": 0.8443752049852411,
+   "raw:delivered": 0.9777070063694268,
+   "derived:never_held": 0.07067891111839948,
+   "derived:blocked": 0.0719908166612004,
+   "raw:held_not_sent": 0.012738853503184714,
+   "derived:held_not_sent": 0.00754345687110528,
+   "raw:blocked": 0.006369426751592357,
+   "derived:sent_elsewhere": 0.005411610364053788,
+   "raw:sent_elsewhere": 0.0031847133757961785
+  },
+  "root_causes": {
+   "inference omitted (conjunction)": 0.2979452054794521,
+   "inference omitted": 0.5445205479452054,
+   "blocked": 0.6164383561643836,
+   "inference omitted (existential)": 0.0410958904109589,
+   "raw fact not forwarded": 0.010273972602739725,
+   "conclusion not forwarded": 0.11301369863013698,
+   "sent to another agent": 0.06506849315068493
+  }
+ },
+ "exec-gemma-off-symbolic-certified+facts": {
+  "replayed": 720,
+  "not_replayable": 0,
+  "failed": 398,
+  "relay_attempts_per_run": 0.006944444444444444,
+  "omission": {
+   "own": 0.04968589377498572,
+   "chained": 0.2328767123287671,
+   "received": 0.08192457737321196
+  },
+  "omission_n": {
+   "own": 1751,
+   "chained": 365,
+   "received": 3076
+  },
+  "sent_share": {
+   "derived": 0.7995444191343963,
+   "raw": 0.05586728470358624
+  },
+  "required_delivered": {
+   "derived": 0.7525418169891768,
+   "raw": 0.9299363057324841
+  },
+  "required_status": {
+   "derived:delivered": 0.7525418169891768,
+   "derived:blocked": 0.1252869793374877,
+   "derived:never_held": 0.11708756969498196,
+   "raw:delivered": 0.9299363057324841,
+   "raw:held_not_sent": 0.054140127388535034,
+   "derived:held_not_sent": 0.00377172843555264,
+   "derived:sent_elsewhere": 0.0013119055428009183,
+   "raw:blocked": 0.01592356687898089
+  },
+  "root_causes": {
+   "inference omitted": 0.6809045226130653,
+   "blocked": 0.7763819095477387,
+   "inference omitted (existential)": 0.07035175879396985,
+   "inference omitted (conjunction)": 0.20351758793969849,
+   "raw fact not forwarded": 0.02512562814070352,
+   "conclusion not forwarded": 0.032663316582914576,
+   "sent to another agent": 0.010050251256281407
+  }
+ },
+ "exec-deepseek-on-symbolic-certified+facts": {
+  "replayed": 720,
+  "not_replayable": 0,
+  "failed": 5,
+  "relay_attempts_per_run": 0.004166666666666667,
+  "omission": {
+   "own": 0.0005711022272986865,
+   "chained": 0.0,
+   "received": 0.0007022471910112359
+  },
+  "omission_n": {
+   "own": 1751,
+   "chained": 436,
+   "received": 4272
+  },
+  "sent_share": {
+   "derived": 0.6872269339501413,
+   "raw": 0.058550866064893875
+  },
+  "required_delivered": {
+   "derived": 0.9975401771072483,
+   "raw": 1.0
+  },
+  "required_status": {
+   "derived:delivered": 0.9975401771072483,
+   "raw:delivered": 1.0,
+   "derived:never_held": 0.0014758937356510332,
+   "derived:blocked": 0.0009839291571006887
+  },
+  "root_causes": {
+   "inference omitted": 0.4,
+   "inference omitted (existential)": 0.4,
+   "blocked": 0.8
+  }
+ }
+}

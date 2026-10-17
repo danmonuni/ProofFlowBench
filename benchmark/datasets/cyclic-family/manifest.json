@@ -1,0 +1,126 @@
+{
+ "dataset": "cyclic-family",
+ "task": {
+  "row": "cyclic",
+  "kind": "family"
+ },
+ "records": 120,
+ "file": "records.jsonl.gz",
+ "sha256": "73d35a0eb8df7429e410664e1d5d570f23f672bbb9d9db498b1371145ecbecaa",
+ "structure_keys": 120,
+ "by_motif": {
+  "chain": 24,
+  "conjunction": 5,
+  "fork": 16,
+  "random": 32,
+  "relational": 23,
+  "shared": 20
+ },
+ "by_track": {
+  "choice": 63,
+  "noise": 57
+ },
+ "by_size_bin": {
+  "2-4": 63,
+  "5-8": 49,
+  "9+": 8
+ },
+ "by_domain": {
+  "archaeological-dig": 10,
+  "archives": 10,
+  "avalanche-control": 10,
+  "customs-border": 10,
+  "data-centre": 10,
+  "election-audit": 10,
+  "museum-collections": 10,
+  "payment-compliance": 10,
+  "research-vessel": 10,
+  "seed-bank": 10,
+  "university-admissions": 10,
+  "weather-service": 10
+ },
+ "strata": {
+  "chain/choice/2-4": 6,
+  "chain/choice/5-8": 6,
+  "chain/noise/2-4": 6,
+  "chain/noise/5-8": 6,
+  "conjunction/choice/2-4": 5,
+  "fork/choice/2-4": 6,
+  "fork/choice/5-8": 2,
+  "fork/noise/2-4": 6,
+  "fork/noise/5-8": 2,
+  "random/choice/2-4": 6,
+  "random/choice/5-8": 6,
+  "random/choice/9+": 4,
+  "random/noise/2-4": 6,
+  "random/noise/5-8": 6,
+  "random/noise/9+": 4,
+  "relational/choice/2-4": 6,
+  "relational/choice/5-8": 6,
+  "relational/noise/2-4": 6,
+  "relational/noise/5-8": 5,
+  "shared/choice/2-4": 5,
+  "shared/choice/5-8": 5,
+  "shared/noise/2-4": 5,
+  "shared/noise/5-8": 5
+ },
+ "size": {
+  "agents": {
+   "min": 2,
+   "median": 4,
+   "max": 11
+  },
+  "skills": {
+   "min": 8,
+   "median": 15,
+   "max": 31
+  },
+  "predicates": {
+   "min": 13,
+   "median": 22,
+   "max": 43
+  },
+  "channels": {
+   "min": 2,
+   "median": 6,
+   "max": 38
+  },
+  "messages": {
+   "min": 2,
+   "median": 8,
+   "max": 46
+  },
+  "visits": {
+   "min": 3,
+   "median": 7,
+   "max": 21
+  },
+  "admissible_cases": {
+   "min": 16,
+   "median": 32,
+   "max": 128
+  }
+ },
+ "presentations": {
+  "named": 120
+ },
+ "narratives": {
+  "written": 120,
+  "rounds": {
+   "1": 120
+  }
+ },
+ "description_determined": 120,
+ "admission": {
+  "candidates": 480,
+  "certified": 281,
+  "rejected": {
+   "wrong row": 130,
+   "no valid lower-bound schedule": 67,
+   "empty channel graph": 2
+  },
+  "duplicate_structures": 31,
+  "distinct_admissible": 250,
+  "selected": 120
+ }
+}

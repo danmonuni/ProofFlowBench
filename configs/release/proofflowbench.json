@@ -1,0 +1,25 @@
+{
+ "version": "release-config-v1",
+ "name": "proofflowbench",
+ "per_dataset": 120,
+ "seeds": 40,
+ "seed_bases": {
+  "acyclic-instance": 100000,
+  "acyclic-family": 200000,
+  "cyclic-instance": 300000,
+  "cyclic-family": 400000
+ },
+ "motifs": [
+  "chain",
+  "conjunction",
+  "fork",
+  "random",
+  "relational",
+  "shared"
+ ],
+ "optional_facts": 4,
+ "alternatives": 2,
+ "choice_slots": 3,
+ "salt": "proofflowbench",
+ "directives": "configs/flavor/release.json"
+}

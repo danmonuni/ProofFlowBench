@@ -1,0 +1,227 @@
+{
+ "per_condition": [
+  {
+   "condition": "check-deepseek-on-symbolic-by-deepseek-off",
+   "calls": 660,
+   "truncation": 0.0,
+   "parse_failure": 0.0,
+   "spent_usd": 0.00067171
+  },
+  {
+   "condition": "check-gemma-on-symbolic-by-deepseek-off",
+   "calls": 825,
+   "truncation": 0.0,
+   "parse_failure": 0.0012121212121212121,
+   "spent_usd": 0.0174277877
+  },
+  {
+   "condition": "exec-deepseek-off-abstract-certified",
+   "calls": 5279,
+   "truncation": 0.0,
+   "parse_failure": 0.004167455957567721,
+   "spent_usd": 0.3643457365999999
+  },
+  {
+   "condition": "exec-deepseek-off-discursive-certified",
+   "calls": 5279,
+   "truncation": 0.0,
+   "parse_failure": 0.06023868156847888,
+   "spent_usd": 0.28691170720000003
+  },
+  {
+   "condition": "exec-deepseek-off-symbolic-certified",
+   "calls": 5279,
+   "truncation": 0.0,
+   "parse_failure": 0.0013260087137715476,
+   "spent_usd": 0.021604082599999998
+  },
+  {
+   "condition": "exec-deepseek-off-symbolic-certified-rounds",
+   "calls": 32726,
+   "truncation": 0.00012222697549349142,
+   "parse_failure": 0.0014361669620485242,
+   "spent_usd": 1.9185618674560003
+  },
+  {
+   "condition": "exec-deepseek-off-symbolic-cut1",
+   "calls": 2539,
+   "truncation": 0.0,
+   "parse_failure": 0.0007877116975187081,
+   "spent_usd": 0.0018502788
+  },
+  {
+   "condition": "exec-deepseek-off-symbolic-cut2",
+   "calls": 2505,
+   "truncation": 0.0,
+   "parse_failure": 0.0003992015968063872,
+   "spent_usd": 0.0024390346000000007
+  },
+  {
+   "condition": "exec-deepseek-off-symbolic-description",
+   "calls": 2868,
+   "truncation": 0.0,
+   "parse_failure": 0.0024407252440725243,
+   "spent_usd": 0.18586879559999997
+  },
+  {
+   "condition": "exec-deepseek-off-symbolic-drop-send",
+   "calls": 2740,
+   "truncation": 0.0,
+   "parse_failure": 0.0025547445255474453,
+   "spent_usd": 0.06308579460000001
+  },
+  {
+   "condition": "exec-deepseek-off-symbolic-drop-turn",
+   "calls": 2380,
+   "truncation": 0.0,
+   "parse_failure": 0.0012605042016806723,
+   "spent_usd": 0.030035128800000012
+  },
+  {
+   "condition": "exec-deepseek-off-symbolic-full",
+   "calls": 14778,
+   "truncation": 0.029300311273514686,
+   "parse_failure": 0.031195019623765058,
+   "spent_usd": 2.0810183028000004
+  },
+  {
+   "condition": "exec-deepseek-off-symbolic-one-pass",
+   "calls": 1612,
+   "truncation": 0.0,
+   "parse_failure": 0.0,
+   "spent_usd": 0.042747683600000023
+  },
+  {
+   "condition": "exec-deepseek-off-symbolic-reverse",
+   "calls": 2539,
+   "truncation": 0.0,
+   "parse_failure": 0.0023631350925561244,
+   "spent_usd": 0.0033772979
+  },
+  {
+   "condition": "exec-deepseek-off-symbolic-revisit",
+   "calls": 3097,
+   "truncation": 0.0,
+   "parse_failure": 0.0012915724895059735,
+   "spent_usd": 0.058188772
+  },
+  {
+   "condition": "exec-deepseek-off-symbolic-single",
+   "calls": 313,
+   "truncation": 0.0,
+   "parse_failure": 0.0,
+   "spent_usd": 0.08337740329999999
+  },
+  {
+   "condition": "exec-deepseek-off-symbolic-spurious",
+   "calls": 5073,
+   "truncation": 0.0,
+   "parse_failure": 0.0021683422038241674,
+   "spent_usd": 0.11569573220000019
+  },
+  {
+   "condition": "exec-deepseek-off-symbolic-swap",
+   "calls": 2740,
+   "truncation": 0.0,
+   "parse_failure": 0.0018248175182481751,
+   "spent_usd": 0.021740337900000007
+  },
+  {
+   "condition": "exec-deepseek-on-symbolic-certified",
+   "calls": 5279,
+   "truncation": 0.00037885963250615644,
+   "parse_failure": 0.0018942981625307824,
+   "spent_usd": 3.9291339275999997
+  },
+  {
+   "condition": "exec-gemma-off-symbolic-certified",
+   "calls": 5279,
+   "truncation": 0.0011365788975184693,
+   "parse_failure": 0.00530403485508619,
+   "spent_usd": 0.18001129400000002
+  },
+  {
+   "condition": "exec-gemma-off-symbolic-single",
+   "calls": 522,
+   "truncation": 0.009578544061302681,
+   "parse_failure": 0.028735632183908046,
+   "spent_usd": 0.05254767799999997
+  },
+  {
+   "condition": "exec-qwen-off-symbolic-certified",
+   "calls": 5279,
+   "truncation": 0.00037885963250615644,
+   "parse_failure": 0.0028414472437961733,
+   "spent_usd": 0.3059018199999996
+  },
+  {
+   "condition": "exec-qwen-off-symbolic-single",
+   "calls": 506,
+   "truncation": 0.0,
+   "parse_failure": 0.0,
+   "spent_usd": 0.08595673599999999
+  }
+ ],
+ "measured_tokens_per_call": {
+  "agent-deepseek-off": 87.54710828899948,
+  "agent-deepseek-on": 1118.84428869104,
+  "agent-gemma-off": 78.20444750905017,
+  "agent-qwen-off": 78.70875479595396
+ },
+ "flags": [],
+ "estimate": {
+  "D1": {
+   "cost_usd": 7.594433100457143,
+   "worst_usd": 25.277576722285716
+  },
+  "D2": {
+   "cost_usd": 16.07555233394286,
+   "worst_usd": 53.92283084228571
+  },
+  "D3": {
+   "cost_usd": 0.0734278896,
+   "worst_usd": 0.5123656594285714
+  },
+  "D4": {
+   "cost_usd": 3.5207878896,
+   "worst_usd": 11.839405659428571
+  },
+  "E1": {
+   "cost_usd": 1.5591528169101463,
+   "worst_usd": 4.074262938048928
+  },
+  "E2": {
+   "cost_usd": 0.6361723375685613,
+   "worst_usd": 0.723095265183064
+  },
+  "E3": {
+   "cost_usd": 3.61229448482559,
+   "worst_usd": 4.088615477142858
+  },
+  "E5": {
+   "cost_usd": 0.6073683161623035,
+   "worst_usd": 1.1096495180180193
+  },
+  "E4": {
+   "cost_usd": 0.08636253518896393,
+   "worst_usd": 0.14421569885822155
+  }
+ },
+ "estimate_usd": 33.765551704255564,
+ "estimate_worst_usd": 101.69201778067966,
+ "ceiling_usd": 67.53110340851113,
+ "assumptions": {
+  "chars_per_token": 3.5,
+  "oracle_reply_tokens": 108.71960317460318,
+  "agent_reply_tokens": 150,
+  "reasoning_tokens": 3000,
+  "design_reasoning_tokens": 7000,
+  "best_assumed": "qwen",
+  "measured": {
+   "agent-deepseek-off": 87.54710828899948,
+   "agent-deepseek-on": 1118.84428869104,
+   "agent-gemma-off": 78.20444750905017,
+   "agent-qwen-off": 78.70875479595396
+  }
+ }
+}

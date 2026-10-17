@@ -1,0 +1,255 @@
+{
+ "version": "flavor-directives-v1",
+ "domains": [
+  {
+   "key": "emergency-department",
+   "description": "triage and treatment decisions for patients arriving at a hospital emergency department",
+   "case": "patient"
+  },
+  {
+   "key": "mountain-rescue",
+   "description": "decisions on callouts at a volunteer mountain rescue team",
+   "case": "callout"
+  },
+  {
+   "key": "zoo-veterinary",
+   "description": "health and husbandry decisions about animals at a zoo's veterinary service",
+   "case": "animal"
+  },
+  {
+   "key": "blood-service",
+   "description": "release decisions on donations at a blood transfusion service",
+   "case": "donation"
+  },
+  {
+   "key": "anti-doping",
+   "description": "results management of athletes' samples at an anti-doping laboratory",
+   "case": "sample"
+  },
+  {
+   "key": "clinical-trial",
+   "description": "eligibility and safety decisions on participants in a clinical trial",
+   "case": "participant"
+  },
+  {
+   "key": "pharmacovigilance",
+   "description": "assessment of adverse-event reports at a medicines regulator",
+   "case": "report"
+  },
+  {
+   "key": "transplant-centre",
+   "description": "acceptance decisions on donor organ offers at a transplant centre",
+   "case": "offer"
+  },
+  {
+   "key": "wildfire-service",
+   "description": "initial-attack decisions on wildfire reports at a regional fire service",
+   "case": "fire"
+  },
+  {
+   "key": "volcano-observatory",
+   "description": "alert-level decisions on episodes of unrest at a volcano observatory",
+   "case": "episode"
+  },
+  {
+   "key": "seed-bank",
+   "description": "storage and regeneration decisions on seed accessions at a national seed bank",
+   "case": "accession"
+  },
+  {
+   "key": "research-vessel",
+   "description": "decisions on instrument deployments aboard an oceanographic research vessel",
+   "case": "deployment"
+  },
+  {
+   "key": "avalanche-control",
+   "description": "opening and closure decisions on ski-area slopes by an avalanche control team",
+   "case": "slope"
+  },
+  {
+   "key": "satellite-operations",
+   "description": "anomaly handling at a satellite mission operations centre",
+   "case": "anomaly"
+  },
+  {
+   "key": "archaeological-dig",
+   "description": "recording and conservation decisions on finds at an archaeological excavation",
+   "case": "find"
+  },
+  {
+   "key": "weather-service",
+   "description": "warning decisions on storms at a national weather service",
+   "case": "storm"
+  },
+  {
+   "key": "wildlife-rescue",
+   "description": "treatment and release decisions on injured animals at a wildlife rescue centre",
+   "case": "casualty"
+  },
+  {
+   "key": "apiary",
+   "description": "colony-health decisions at a commercial beekeeping operation",
+   "case": "colony"
+  },
+  {
+   "key": "winery",
+   "description": "decisions on grape lots and wine batches at a winery",
+   "case": "batch"
+  },
+  {
+   "key": "fisheries-inspection",
+   "description": "inspection of catch landings by a fisheries authority",
+   "case": "landing"
+  },
+  {
+   "key": "flood-control",
+   "description": "operating decisions on river reaches at a flood-control centre",
+   "case": "reach"
+  },
+  {
+   "key": "observatory",
+   "description": "scheduling decisions on observing proposals at an astronomical observatory",
+   "case": "proposal"
+  },
+  {
+   "key": "museum-collections",
+   "description": "loan and conservation decisions on objects at a museum",
+   "case": "object"
+  },
+  {
+   "key": "newsroom",
+   "description": "verification decisions on claims at a newsroom fact-checking desk",
+   "case": "claim"
+  },
+  {
+   "key": "election-audit",
+   "description": "audit decisions on ballot batches at an election office",
+   "case": "batch"
+  },
+  {
+   "key": "film-production",
+   "description": "safety sign-off for stunts on a film production",
+   "case": "stunt"
+  },
+  {
+   "key": "archives",
+   "description": "handling and digitisation decisions on items at a national archive",
+   "case": "item"
+  },
+  {
+   "key": "music-festival",
+   "description": "crowd-safety decisions at a large music festival",
+   "case": "stage"
+  },
+  {
+   "key": "match-officiating",
+   "description": "video review of match incidents by a football refereeing team",
+   "case": "incident"
+  },
+  {
+   "key": "auction-house",
+   "description": "authentication and sale decisions on lots at a fine-art auction house",
+   "case": "lot"
+  },
+  {
+   "key": "university-admissions",
+   "description": "admission decisions on applications at a university",
+   "case": "application"
+  },
+  {
+   "key": "patent-office",
+   "description": "examination of patent applications at a patent office",
+   "case": "application"
+  },
+  {
+   "key": "aircraft-maintenance",
+   "description": "airworthiness decisions on aircraft at an airline maintenance base",
+   "case": "aircraft"
+  },
+  {
+   "key": "air-traffic-control",
+   "description": "routing and flow decisions on flights at an area control centre",
+   "case": "flight"
+  },
+  {
+   "key": "rail-infrastructure",
+   "description": "maintenance decisions on track and structures at a railway infrastructure manager",
+   "case": "asset"
+  },
+  {
+   "key": "container-port",
+   "description": "berthing and cargo decisions on vessels at a container port",
+   "case": "vessel"
+  },
+  {
+   "key": "grid-operations",
+   "description": "operational decisions in an electricity transmission control room",
+   "case": "event"
+  },
+  {
+   "key": "water-utility",
+   "description": "treatment and supply decisions at a drinking-water utility",
+   "case": "sample"
+  },
+  {
+   "key": "dam-safety",
+   "description": "safety decisions on dams by a reservoir safety team",
+   "case": "dam"
+  },
+  {
+   "key": "open-pit-mine",
+   "description": "safety decisions on blasts at an open-pit mine",
+   "case": "blast"
+  },
+  {
+   "key": "semiconductor-fab",
+   "description": "disposition of wafer lots at a semiconductor fab",
+   "case": "wafer"
+  },
+  {
+   "key": "data-centre",
+   "description": "operations decisions on racks at a data centre",
+   "case": "rack"
+  },
+  {
+   "key": "payment-compliance",
+   "description": "financial-crime screening of payments at a bank",
+   "case": "payment"
+  },
+  {
+   "key": "insurance-claims",
+   "description": "assessment of claims at a property and motor insurer",
+   "case": "claim"
+  },
+  {
+   "key": "customs-border",
+   "description": "clearance of consignments at a customs office",
+   "case": "consignment"
+  },
+  {
+   "key": "security-operations",
+   "description": "incident response to alerts in a company's security operations centre",
+   "case": "alert"
+  },
+  {
+   "key": "software-release",
+   "description": "go or no-go decisions on releases at a software company",
+   "case": "release"
+  },
+  {
+   "key": "food-safety",
+   "description": "inspection of food businesses by a public food-safety authority",
+   "case": "premises"
+  }
+ ],
+ "domains_per_dataset": 12,
+ "framing": "Each team is a set of units of one organisation that handle incoming cases; every rule is a piece of know-how that one unit applies, and the decision is an operational judgement about the case. Make the setting vivid and specific to the domain: its own objects, measurements, documents and judgements, not generic risk language.",
+ "agents": "units",
+ "register": "professional",
+ "avoid": [
+  "names of real companies, products or people",
+  "rules that would be dangerous advice if read as true",
+  "the same wording for different concepts across the rules of one team"
+ ],
+ "notes": "Observations are things a case record states; conclusions are judgements a unit writes down. Keep each phrase short and concrete."
+}

@@ -1,0 +1,13 @@
+{
+ "best": "deepseek",
+ "runner_up": "gemma",
+ "rates": {
+  "deepseek": 0.9555555555555556,
+  "qwen": 0.6958333333333333,
+  "gemma": 0.7347222222222223
+ },
+ "units_per_dataset": 120,
+ "block": "D1",
+ "left_out": [],
+ "note": "regenerated from the saved D1 rows on 16 October to add the runner-up (the first file had no runner_up field)"
+}

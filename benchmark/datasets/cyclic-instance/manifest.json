@@ -1,0 +1,127 @@
+{
+ "dataset": "cyclic-instance",
+ "task": {
+  "row": "cyclic",
+  "kind": "instance"
+ },
+ "records": 120,
+ "file": "records.jsonl.gz",
+ "sha256": "034d45134c2bbb68f0fb33ff5c5c5f5522b50fe3ffeb125f6166759a394d0ef9",
+ "structure_keys": 120,
+ "by_motif": {
+  "chain": 24,
+  "conjunction": 6,
+  "fork": 20,
+  "random": 26,
+  "relational": 24,
+  "shared": 20
+ },
+ "by_track": {
+  "choice": 64,
+  "noise": 56
+ },
+ "by_size_bin": {
+  "2-4": 64,
+  "5-8": 54,
+  "9+": 2
+ },
+ "by_domain": {
+  "clinical-trial": 10,
+  "container-port": 10,
+  "flood-control": 10,
+  "mountain-rescue": 10,
+  "music-festival": 10,
+  "open-pit-mine": 10,
+  "pharmacovigilance": 10,
+  "satellite-operations": 10,
+  "semiconductor-fab": 10,
+  "water-utility": 10,
+  "wildfire-service": 10,
+  "zoo-veterinary": 10
+ },
+ "strata": {
+  "chain/choice/2-4": 6,
+  "chain/choice/5-8": 6,
+  "chain/noise/2-4": 6,
+  "chain/noise/5-8": 6,
+  "conjunction/choice/2-4": 6,
+  "fork/choice/2-4": 6,
+  "fork/choice/5-8": 5,
+  "fork/noise/2-4": 6,
+  "fork/noise/5-8": 3,
+  "random/choice/2-4": 6,
+  "random/choice/5-8": 6,
+  "random/choice/9+": 1,
+  "random/noise/2-4": 6,
+  "random/noise/5-8": 6,
+  "random/noise/9+": 1,
+  "relational/choice/2-4": 6,
+  "relational/choice/5-8": 6,
+  "relational/noise/2-4": 6,
+  "relational/noise/5-8": 6,
+  "shared/choice/2-4": 5,
+  "shared/choice/5-8": 5,
+  "shared/noise/2-4": 5,
+  "shared/noise/5-8": 5
+ },
+ "size": {
+  "agents": {
+   "min": 2,
+   "median": 4,
+   "max": 10
+  },
+  "skills": {
+   "min": 7,
+   "median": 14,
+   "max": 29
+  },
+  "predicates": {
+   "min": 12,
+   "median": 23,
+   "max": 42
+  },
+  "channels": {
+   "min": 2,
+   "median": 6,
+   "max": 26
+  },
+  "messages": {
+   "min": 2,
+   "median": 8,
+   "max": 28
+  },
+  "visits": {
+   "min": 3,
+   "median": 7,
+   "max": 18
+  },
+  "admissible_cases": {
+   "min": 16,
+   "median": 32,
+   "max": 128
+  }
+ },
+ "presentations": {
+  "named": 120
+ },
+ "narratives": {
+  "written": 120,
+  "rounds": {
+   "1": 120
+  }
+ },
+ "case_dependent": 64,
+ "admission": {
+  "candidates": 480,
+  "certified": 320,
+  "rejected": {
+   "no admissible case (wrong row)": 79,
+   "no admissible case (no valid lower-bound schedule)": 53,
+   "no admissible case (case does not change the channels)": 25,
+   "no admissible case (empty channel graph)": 3
+  },
+  "duplicate_structures": 27,
+  "distinct_admissible": 293,
+  "selected": 120
+ }
+}

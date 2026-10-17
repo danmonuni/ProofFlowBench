@@ -1,0 +1,79 @@
+{
+ "per_condition": [
+  {
+   "condition": "exec-deepseek-off-symbolic-certified+chain",
+   "calls": 5279,
+   "truncation": 0.00018942981625307822,
+   "parse_failure": 0.0005682894487592347,
+   "spent_usd": 0.4400251589640001
+  }
+ ],
+ "measured_tokens_per_call": {
+  "agent-deepseek-off": 87.91740860011366
+ },
+ "flags": [],
+ "estimate": {
+  "D1": {
+   "cost_usd": 7.594433100457143,
+   "worst_usd": 25.277576722285716
+  },
+  "D2": {
+   "cost_usd": 16.07555233394286,
+   "worst_usd": 53.92283084228571
+  },
+  "D3": {
+   "cost_usd": 0.0734278896,
+   "worst_usd": 0.5123656594285714
+  },
+  "D4": {
+   "cost_usd": 3.5207878896,
+   "worst_usd": 11.839405659428571
+  },
+  "E1": {
+   "cost_usd": 1.5648099466050813,
+   "worst_usd": 4.08900136293447
+  },
+  "E2": {
+   "cost_usd": 0.6385248524826672,
+   "worst_usd": 0.7257694525714287
+  },
+  "E3": {
+   "cost_usd": 10.092038687306363,
+   "worst_usd": 11.422785641142859
+  },
+  "E5": {
+   "cost_usd": 0.8773116982328902,
+   "worst_usd": 1.5587661685714285
+  },
+  "E6": {
+   "cost_usd": 0.0,
+   "worst_usd": 0.0
+  },
+  "E7": {
+   "cost_usd": 0.0,
+   "worst_usd": 0.0
+  },
+  "E8": {
+   "cost_usd": 0.0,
+   "worst_usd": 0.0
+  },
+  "E4": {
+   "cost_usd": 0.08667711567166415,
+   "worst_usd": 0.14474101280437313
+  }
+ },
+ "estimate_usd": 40.523563513898665,
+ "estimate_worst_usd": 109.49324252145313,
+ "ceiling_usd": 81.04712702779733,
+ "assumptions": {
+  "chars_per_token": 3.5,
+  "oracle_reply_tokens": 108.71960317460318,
+  "agent_reply_tokens": 150,
+  "reasoning_tokens": 3000,
+  "design_reasoning_tokens": 7000,
+  "best_assumed": "qwen",
+  "measured": {
+   "agent-deepseek-off": 87.91740860011366
+  }
+ }
+}

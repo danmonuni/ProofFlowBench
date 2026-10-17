@@ -1,0 +1,191 @@
+{
+ "generated_at": "2026-10-14T13:15:25.321935+00:00",
+ "python": "3.12.14",
+ "git_commit": "3e30422aac421e92e3eece634e2c835be5832548",
+ "source_tree_dirty": true,
+ "config": "configs/study/proofflowbench-study.toml",
+ "config_sha256": "e5a4e57d6b7080a2da55186bd046ffa650a1f77f833ca1589803c8c44aa537ec",
+ "release_manifests": {
+  "acyclic-instance": "d3b418c739c50d9bb25cf3ff4dbc29525b05bd900e62250dcc78c3ef74113882",
+  "acyclic-family": "6c75d7dc9ae84082d3f29214fd12cd9bc233305ac3d22e80b3274a9896266293",
+  "cyclic-instance": "8677fe2ee7b016e0bd233cf1ca65834e3ed8f9adc2cae12fcd3ca6c489378de5",
+  "cyclic-family": "f72c0820e65bb4e2a63e1e7f459de051549ac4d73509c69bf6bb7d5038f68ca6"
+ },
+ "subset": {
+  "acyclic-family": [
+   "af-015",
+   "af-083",
+   "af-081",
+   "af-102",
+   "af-074",
+   "af-097",
+   "af-061",
+   "af-017",
+   "af-021",
+   "af-013",
+   "af-115",
+   "af-056"
+  ],
+  "cyclic-family": [
+   "cf-040",
+   "cf-117",
+   "cf-061",
+   "cf-079",
+   "cf-022",
+   "cf-060",
+   "cf-101",
+   "cf-023",
+   "cf-074",
+   "cf-112",
+   "cf-073",
+   "cf-076"
+  ]
+ },
+ "source_sha256": "0aa012dd7d2d3adf168c352db537dc49b1a9f1acde09aa5eeac6a42c1aead6d7",
+ "model_calls": 0,
+ "grid": [
+  [
+   0.5,
+   1.0,
+   0.2
+  ],
+  [
+   0.5,
+   1.0,
+   0.5
+  ],
+  [
+   0.5,
+   1.0,
+   1.0
+  ],
+  [
+   0.5,
+   3.0,
+   0.2
+  ],
+  [
+   0.5,
+   3.0,
+   0.5
+  ],
+  [
+   0.5,
+   3.0,
+   1.0
+  ],
+  [
+   0.5,
+   10.0,
+   0.2
+  ],
+  [
+   0.5,
+   10.0,
+   0.5
+  ],
+  [
+   0.5,
+   10.0,
+   1.0
+  ],
+  [
+   0.7,
+   1.0,
+   0.2
+  ],
+  [
+   0.7,
+   1.0,
+   0.5
+  ],
+  [
+   0.7,
+   1.0,
+   1.0
+  ],
+  [
+   0.7,
+   3.0,
+   0.2
+  ],
+  [
+   0.7,
+   3.0,
+   0.5
+  ],
+  [
+   0.7,
+   3.0,
+   1.0
+  ],
+  [
+   0.7,
+   10.0,
+   0.2
+  ],
+  [
+   0.7,
+   10.0,
+   0.5
+  ],
+  [
+   0.7,
+   10.0,
+   1.0
+  ],
+  [
+   0.9,
+   1.0,
+   0.2
+  ],
+  [
+   0.9,
+   1.0,
+   0.5
+  ],
+  [
+   0.9,
+   1.0,
+   1.0
+  ],
+  [
+   0.9,
+   3.0,
+   0.2
+  ],
+  [
+   0.9,
+   3.0,
+   0.5
+  ],
+  [
+   0.9,
+   3.0,
+   1.0
+  ],
+  [
+   0.9,
+   10.0,
+   0.2
+  ],
+  [
+   0.9,
+   10.0,
+   0.5
+  ],
+  [
+   0.9,
+   10.0,
+   1.0
+  ]
+ ],
+ "budgets": [
+  16,
+  64,
+  256
+ ],
+ "batch": 4,
+ "estimator": "leave-one-out baseline, one update per batch",
+ "executor": "symbolic, rounds protocol"
+}

@@ -1,0 +1,65 @@
+
+== exec-deepseek-off-symbolic-certified: 720 replayed (0 not replayable), 590 failed, relay attempts/run 3.06
+  omission | premises held: {'own': '3% of 1751', 'chained': '24% of 351', 'received': '13% of 1538'}
+  facts sent to someone: {'derived': '75% of 4539', 'raw': '12% of 4099'}
+  root causes in failed runs: {'conclusion not forwarded': '40%', 'inference omitted': '40%', 'sent to another agent': '38%', 'raw fact not forwarded': '18%', 'blocked': '16%', 'inference omitted (conjunction)': '5%', 'inference omitted (existential)': '3%'}
+
+== exec-deepseek-on-symbolic-certified: 720 replayed (0 not replayable), 220 failed, relay attempts/run 6.56
+  omission | premises held: {'own': '0% of 1751', 'chained': '0% of 400', 'received': '0% of 3257'}
+  facts sent to someone: {'derived': '83% of 6826', 'raw': '22% of 4099'}
+  root causes in failed runs: {'sent to another agent': '41%', 'raw fact not forwarded': '41%', 'conclusion not forwarded': '25%', 'inference omitted': '3%', 'inference omitted (conjunction)': '0%'}
+
+== exec-deepseek-off-symbolic-certified-rounds: 691 replayed (29 not replayable), 282 failed, relay attempts/run 28.86
+  omission | premises held: {'own': '0% of 1683', 'chained': '2% of 385', 'received': '4% of 3030'}
+  facts sent to someone: {'derived': '90% of 6333', 'raw': '35% of 3910'}
+  root causes in failed runs: {'blocked': '51%', 'sent to another agent': '38%', 'inference omitted': '37%', 'raw fact not forwarded': '18%', 'conclusion not forwarded': '10%', 'inference omitted (conjunction)': '9%'}
+
+== exec-qwen-off-symbolic-certified: 720 replayed (0 not replayable), 680 failed, relay attempts/run 1.33
+  omission | premises held: {'own': '3% of 1751', 'chained': '41% of 333', 'received': '12% of 852'}
+  facts sent to someone: {'derived': '53% of 3774', 'raw': '8% of 4099'}
+  root causes in failed runs: {'conclusion not forwarded': '70%', 'inference omitted': '33%', 'sent to another agent': '28%', 'raw fact not forwarded': '19%', 'blocked': '9%', 'inference omitted (conjunction)': '3%', 'inference omitted (existential)': '2%'}
+
+== exec-gemma-off-symbolic-certified: 720 replayed (0 not replayable), 637 failed, relay attempts/run 1.54
+  omission | premises held: {'own': '9% of 1751', 'chained': '34% of 326', 'received': '12% of 1375'}
+  facts sent to someone: {'derived': '78% of 3921', 'raw': '4% of 4099'}
+  root causes in failed runs: {'inference omitted': '45%', 'conclusion not forwarded': '42%', 'blocked': '37%', 'sent to another agent': '28%', 'raw fact not forwarded': '23%', 'inference omitted (existential)': '9%', 'inference omitted (conjunction)': '4%'}
+
+== exec-deepseek-off-symbolic-certified+facts: 720 replayed (0 not replayable), 239 failed, relay attempts/run 0.06
+  omission | premises held: {'own': '1% of 1751', 'chained': '5% of 411', 'received': '4% of 3667'}
+  facts sent to someone: {'derived': '73% of 6640', 'raw': '6% of 4099'}
+  root causes in failed runs: {'blocked': '59%', 'inference omitted': '53%', 'inference omitted (conjunction)': '26%', 'conclusion not forwarded': '5%', 'inference omitted (existential)': '2%', 'sent to another agent': '2%'}
+
+== exec-deepseek-off-symbolic-certified+needs: 720 replayed (0 not replayable), 441 failed, relay attempts/run 1.65
+  omission | premises held: {'own': '1% of 1751', 'chained': '14% of 374', 'received': '9% of 2739'}
+  facts sent to someone: {'derived': '70% of 5746', 'raw': '7% of 4099'}
+  root causes in failed runs: {'inference omitted': '51%', 'blocked': '28%', 'conclusion not forwarded': '21%', 'sent to another agent': '21%', 'raw fact not forwarded': '17%', 'inference omitted (conjunction)': '11%', 'inference omitted (existential)': '2%'}
+
+== exec-deepseek-off-symbolic-certified+chain: 720 replayed (0 not replayable), 494 failed, relay attempts/run 2.04
+  omission | premises held: {'own': '1% of 1751', 'chained': '4% of 355', 'received': '5% of 2158'}
+  facts sent to someone: {'derived': '77% of 5541', 'raw': '12% of 4099'}
+  root causes in failed runs: {'sent to another agent': '43%', 'conclusion not forwarded': '40%', 'raw fact not forwarded': '21%', 'inference omitted': '20%', 'blocked': '19%', 'inference omitted (conjunction)': '4%', 'inference omitted (existential)': '1%'}
+
+== exec-deepseek-off-symbolic-certified+facts+chain: 720 replayed (0 not replayable), 127 failed, relay attempts/run 0.01
+  omission | premises held: {'own': '0% of 1751', 'chained': '1% of 424', 'received': '2% of 3984'}
+  facts sent to someone: {'derived': '68% of 7467', 'raw': '6% of 4099'}
+  root causes in failed runs: {'blocked': '66%', 'inference omitted': '39%', 'inference omitted (conjunction)': '28%', 'conclusion not forwarded': '14%', 'sent to another agent': '2%', 'inference omitted (existential)': '2%', 'raw fact not forwarded': '2%'}
+
+== exec-deepseek-off-symbolic-certified+decoy: 720 replayed (0 not replayable), 717 failed, relay attempts/run 0.35
+  omission | premises held: {'own': '8% of 1751', 'chained': '33% of 304', 'received': '21% of 247'}
+  facts sent to someone: {'derived': '48% of 3198', 'raw': '27% of 4099'}
+  root causes in failed runs: {'conclusion not forwarded': '72%', 'sent to another agent': '47%', 'inference omitted': '28%', 'raw fact not forwarded': '15%', 'blocked': '12%', 'inference omitted (existential)': '5%', 'inference omitted (conjunction)': '3%'}
+
+== exec-qwen-off-symbolic-certified+facts: 720 replayed (0 not replayable), 292 failed, relay attempts/run 0.03
+  omission | premises held: {'own': '2% of 1751', 'chained': '11% of 392', 'received': '6% of 3516'}
+  facts sent to someone: {'derived': '76% of 5993', 'raw': '6% of 4099'}
+  root causes in failed runs: {'blocked': '62%', 'inference omitted': '54%', 'inference omitted (conjunction)': '30%', 'conclusion not forwarded': '11%', 'sent to another agent': '7%', 'inference omitted (existential)': '4%', 'raw fact not forwarded': '1%'}
+
+== exec-gemma-off-symbolic-certified+facts: 720 replayed (0 not replayable), 398 failed, relay attempts/run 0.01
+  omission | premises held: {'own': '5% of 1751', 'chained': '23% of 365', 'received': '8% of 3076'}
+  facts sent to someone: {'derived': '80% of 5268', 'raw': '6% of 4099'}
+  root causes in failed runs: {'blocked': '78%', 'inference omitted': '68%', 'inference omitted (conjunction)': '20%', 'inference omitted (existential)': '7%', 'conclusion not forwarded': '3%', 'raw fact not forwarded': '3%', 'sent to another agent': '1%'}
+
+== exec-deepseek-on-symbolic-certified+facts: 720 replayed (0 not replayable), 5 failed, relay attempts/run 0.00
+  omission | premises held: {'own': '0% of 1751', 'chained': '0% of 436', 'received': '0% of 4272'}
+  facts sent to someone: {'derived': '69% of 7782', 'raw': '6% of 4099'}
+  root causes in failed runs: {'blocked': '80%', 'inference omitted': '40%', 'inference omitted (existential)': '40%'}

@@ -1,0 +1,147 @@
+{
+ "generated_at": "2026-10-16T23:21:00.884838+00:00",
+ "python": "3.12.14",
+ "git_commit": "0e3239b15ba31059d0e982fbd3762c3dcf3dfc26",
+ "source_tree_dirty": true,
+ "config": "configs/study/proofflowbench-study.toml",
+ "config_sha256": "067a0455ae7d6cf7540afd93e177b117e886f77a1fdf773d89b183d4fdd21109",
+ "release_manifests": {
+  "acyclic-instance": "05c1618dc9551ec7bd81c6a77037e5d339b60dee469c61a2c6733bbbc10a2f01",
+  "acyclic-family": "cb2cf1d1985acf2f9a235f2dc38bdf0220d115ea27c4d39215b2275506416646",
+  "cyclic-instance": "5cebe0cd7c6764d5e47cde525c8264390336be67d7e548a732ae78d5f84b6e60",
+  "cyclic-family": "c6aafcd4627d636847d649ac4e2bcca6d881b4189e6322d94a23c05735964d59"
+ },
+ "subset": {
+  "acyclic-family": [
+   "af-015",
+   "af-083",
+   "af-081",
+   "af-102",
+   "af-074",
+   "af-097",
+   "af-061",
+   "af-017",
+   "af-021",
+   "af-013",
+   "af-115",
+   "af-056"
+  ],
+  "cyclic-family": [
+   "cf-040",
+   "cf-117",
+   "cf-061",
+   "cf-079",
+   "cf-022",
+   "cf-060",
+   "cf-101",
+   "cf-023",
+   "cf-074",
+   "cf-112",
+   "cf-073",
+   "cf-076"
+  ]
+ },
+ "source_sha256": "250e22c47cd3c021ab5d639a563153602b7ca4bea99d68b1c80538de0d985c60",
+ "model_calls": 0,
+ "grid": [
+  [
+   0.3,
+   0.01,
+   "expected"
+  ],
+  [
+   0.3,
+   0.01,
+   0.5
+  ],
+  [
+   0.3,
+   0.01,
+   0.8
+  ],
+  [
+   0.3,
+   0.1,
+   "expected"
+  ],
+  [
+   0.3,
+   0.1,
+   0.5
+  ],
+  [
+   0.3,
+   0.1,
+   0.8
+  ],
+  [
+   1.0,
+   0.01,
+   "expected"
+  ],
+  [
+   1.0,
+   0.01,
+   0.5
+  ],
+  [
+   1.0,
+   0.01,
+   0.8
+  ],
+  [
+   1.0,
+   0.1,
+   "expected"
+  ],
+  [
+   1.0,
+   0.1,
+   0.5
+  ],
+  [
+   1.0,
+   0.1,
+   0.8
+  ],
+  [
+   3.0,
+   0.01,
+   "expected"
+  ],
+  [
+   3.0,
+   0.01,
+   0.5
+  ],
+  [
+   3.0,
+   0.01,
+   0.8
+  ],
+  [
+   3.0,
+   0.1,
+   "expected"
+  ],
+  [
+   3.0,
+   0.1,
+   0.5
+  ],
+  [
+   3.0,
+   0.1,
+   0.8
+  ]
+ ],
+ "budgets": [
+  16,
+  64,
+  256
+ ],
+ "batch": 4,
+ "init": 0.5,
+ "rank": 2,
+ "executor": "symbolic, rounds protocol"
+}
